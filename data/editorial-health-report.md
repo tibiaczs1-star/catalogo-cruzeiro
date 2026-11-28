@@ -1,163 +1,163 @@
 # Saude editorial do Jornal
 
-Gerado em: 2026-11-27T15:31:16.405Z
+Gerado em: 2026-11-28T14:55:30.185Z
 Escopo: 360/2023 itens recentes.
 
 ## Resumo
-- Gates: P0 81, P1 189, P2 90
-- Aprovacao humana exigida: 81
+- Gates: P0 115, P1 244, P2 1
+- Aprovacao humana exigida: 115
 - Decisoes humanas registradas: 0
-- Pendencias de fonte: 81
-- Pendencias visuais: 281
+- Pendencias de fonte: 115
+- Pendencias visuais: 335
 - Titulos alternativos gerados: 239
-- Especiais seguros sugeridos: 60
+- Especiais seguros sugeridos: 53
 
 ## Pendencias tecnicas ativas para IDE
-- P0 human-approval: Homem invade casa para fugir da PM, tenta desarmar policial e acaba baleado em Cruzeiro do Sul
+- P0 human-approval: MPAC cobra funcionamento 24 horas do CAPS em Cruzeiro do Sul e Estado pode levar multa de R$ 30 mil
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Homem invade casa para fugir da PM, tenta desarmar policial e acaba baleado em Cruzeiro do Sul
+- P0 ide-fix: MPAC cobra funcionamento 24 horas do CAPS em Cruzeiro do Sul e Estado pode levar multa de R$ 30 mil
   Motivo: Pendencia de fonte: p0-com-fonte-unica.
   Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Vereador condenado por agressão à mulher é eleito presidente da Câmara de Porto Walter
+- P0 human-approval: Vigilantes perseguem e atiram contra homem armado dentro do campus da Ufac; suspeito fugiu
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Vereador condenado por agressão à mulher é eleito presidente da Câmara de Porto Walter
+- P0 ide-fix: Vigilantes perseguem e atiram contra homem armado dentro do campus da Ufac; suspeito fugiu
   Motivo: Pendencia de fonte: p0-com-fonte-unica.
   Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Cruzeiro do Sul cria comissão para acompanhar Bolsa Família e comitê para fiscalizar políticas para idosos
+- P0 human-approval: Após lutar na Ucrânia, cruzeirense volta a Cruzeiro do Sul e faz alerta sobre salários prometidos
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Cruzeiro do Sul cria comissão para acompanhar Bolsa Família e comitê para fiscalizar políticas para idosos
+- P0 ide-fix: Após lutar na Ucrânia, cruzeirense volta a Cruzeiro do Sul e faz alerta sobre salários prometidos
   Motivo: Pendencia de fonte: p0-com-fonte-unica.
   Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Criminosos rendem clientes e assaltam distribuidora no bairro João Alves em Cruzeiro do Sul
+- P0 human-approval: Procon e MPAC fiscalizam postos de combustível em Cruzeiro do Sul, Mâncio Lima e Rodrigues Alves
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Criminosos rendem clientes e assaltam distribuidora no bairro João Alves em Cruzeiro do Sul
+- P0 ide-fix: Procon e MPAC fiscalizam postos de combustível em Cruzeiro do Sul, Mâncio Lima e Rodrigues Alves
   Motivo: Pendencia de fonte: p0-com-fonte-unica.
   Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Acre tem a terceira gasolina mais cara do Brasil, com litro médio a R$ 7,40, aponta ANP
+- P0 human-approval: Pai teria tentado atirar no irmão, mas acabou atingindo o próprio filho de 15 anos no Acre
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Acre tem a terceira gasolina mais cara do Brasil, com litro médio a R$ 7,40, aponta ANP
+- P0 ide-fix: Pai teria tentado atirar no irmão, mas acabou atingindo o próprio filho de 15 anos no Acre
   Motivo: Pendencia de fonte: p0-com-fonte-unica.
   Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Governo do Acre paga parcela atrasada há 3 meses a escolas conveniadas em Cruzeiro do Sul
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Governo do Acre paga parcela atrasada há 3 meses a escolas conveniadas em Cruzeiro do Sul
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Suspeito de tentativa de feminicídio é preso após ataque com faca em Cruzeiro do Sul
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Suspeito de tentativa de feminicídio é preso após ataque com faca em Cruzeiro do Sul
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Seleção do Ifac para cursos técnicos em Cruzeiro do Sul entra em nova etapa; veja o calendário
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Seleção do Ifac para cursos técnicos em Cruzeiro do Sul entra em nova etapa; veja o calendário
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 ide-fix: Seleção do Ifac para cursos técnicos em Cruzeiro do Sul entra em nova etapa; veja o calendário
+- P0 ide-fix: Pai teria tentado atirar no irmão, mas acabou atingindo o próprio filho de 15 anos no Acre
   Motivo: Pendencia visual: p0-p1-sem-credito-visual.
   Comando: Codex IDE: conferir imageUrl/imageCredit/imageLabel da materia e rodar npm run editorial:health.
-- P0 human-approval: Sul do país tem alerta de perigo de chuvas intensas
+- P0 human-approval: Motociclista embriagado bate em carro e fica ferido em Rio Branco
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Sul do país tem alerta de perigo de chuvas intensas
+- P0 ide-fix: Motociclista embriagado bate em carro e fica ferido em Rio Branco
   Motivo: Pendencia de fonte: p0-com-fonte-unica.
   Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 ide-fix: Sul do país tem alerta de perigo de chuvas intensas
+- P0 ide-fix: Motociclista embriagado bate em carro e fica ferido em Rio Branco
   Motivo: Pendencia visual: p0-p1-sem-credito-visual.
   Comando: Codex IDE: conferir imageUrl/imageCredit/imageLabel da materia e rodar npm run editorial:health.
-- P0 human-approval: Mudanças climáticas: nível do mar está subindo e ameaça a vida cotidiana
+- P0 human-approval: Acre tem desigualdade de renda no mesmo nível do Brasil, mas rendimento per capita é 40% menor
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Mudanças climáticas: nível do mar está subindo e ameaça a vida cotidiana
+- P0 ide-fix: Acre tem desigualdade de renda no mesmo nível do Brasil, mas rendimento per capita é 40% menor
   Motivo: Pendencia de fonte: p0-com-fonte-unica.
   Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 ide-fix: Mudanças climáticas: nível do mar está subindo e ameaça a vida cotidiana
+- P0 ide-fix: Acre tem desigualdade de renda no mesmo nível do Brasil, mas rendimento per capita é 40% menor
   Motivo: Pendencia visual: p0-p1-sem-credito-visual.
   Comando: Codex IDE: conferir imageUrl/imageCredit/imageLabel da materia e rodar npm run editorial:health.
-- P0 human-approval: Criminoso armado assalta alunos e funcionária na frente de escola em Rio Branco
+- P0 human-approval: Adolescente de 12 anos leva tiro acidental de rifle na cabeça no Acre
+  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
+  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
+- P0 ide-fix: Adolescente de 12 anos leva tiro acidental de rifle na cabeça no Acre
+  Motivo: Pendencia de fonte: p0-com-fonte-unica.
+  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
+- P0 ide-fix: Adolescente de 12 anos leva tiro acidental de rifle na cabeça no Acre
+  Motivo: Pendencia visual: p0-p1-sem-credito-visual.
+  Comando: Codex IDE: conferir imageUrl/imageCredit/imageLabel da materia e rodar npm run editorial:health.
+- P0 human-approval: Vítima de facada no peito é intubada no Pronto-Socorro de Rio Branco
+  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
+  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
+- P0 ide-fix: Vítima de facada no peito é intubada no Pronto-Socorro de Rio Branco
+  Motivo: Pendencia de fonte: p0-com-fonte-unica.
+  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
+- P0 ide-fix: Vítima de facada no peito é intubada no Pronto-Socorro de Rio Branco
+  Motivo: Pendencia visual: p0-p1-sem-credito-visual.
+  Comando: Codex IDE: conferir imageUrl/imageCredit/imageLabel da materia e rodar npm run editorial:health.
+- P0 human-approval: Homem armado é avistado dentro da Ufac e Polícia Militar é acionada; troca de tiros não é confirmada
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
 
 ## Titulos alternativos
-- Homem invade casa para fugir da PM, tenta desarmar policial e acaba baleado em Cruzeiro do Sul
-  - Homem invade casa para fugir da PM, tenta desarmar policial e acaba baleado em Cruzeiro do Sul: veja os pontos
-  - O que se sabe sobre homem invade casa para fugir da PM, tenta desarmar policial e acaba baleado em Cruzeiro do
-  - Juruá Informativo informa: Homem invade casa para fugir da PM, tenta desarmar policial e acaba baleado em Cruz
-- Vereador condenado por agressão à mulher é eleito presidente da Câmara de Porto Walter
-  - Vereador condenado por agressão à mulher é eleito presidente da Câmara de Porto Walter: veja os pontos princip
-  - O que se sabe sobre vereador condenado por agressão à mulher é eleito presidente da Câmara de Porto Walter
-  - Juruá em Tempo informa: Vereador condenado por agressão à mulher é eleito presidente da Câmara de Porto Walter
-- Rios do Acre estão abaixo de 2 metros e chuvas podem demorar até fevereiro, alerta Defesa Civil
-  - Rios do Acre estão abaixo de 2 metros e chuvas podem demorar até fevereiro, alerta Defesa Civil: veja os ponto
-  - Entenda rios do Acre estão abaixo de 2 metros e chuvas podem demorar até fevereiro, alerta Defesa Civil
-  - ac24horas informa: Rios do Acre estão abaixo de 2 metros e chuvas podem demorar até fevereiro, alerta Defesa C
-- Cruzeiro do Sul cria comissão para acompanhar Bolsa Família e comitê para fiscalizar políticas para idosos
-  - Cruzeiro do Sul cria comissão para acompanhar Bolsa Família e comitê para fiscalizar políticas para idosos: ve
-  - O que se sabe sobre cruzeiro do Sul cria comissão para acompanhar Bolsa Família e comitê para fiscalizar polít
-  - ac24horas informa: Cruzeiro do Sul cria comissão para acompanhar Bolsa Família e comitê para fiscalizar políti
-- Criminosos rendem clientes e assaltam distribuidora no bairro João Alves em Cruzeiro do Sul
-  - Criminosos rendem clientes e assaltam distribuidora no bairro João Alves em Cruzeiro do Sul: veja os pontos pr
-  - O que se sabe sobre criminosos rendem clientes e assaltam distribuidora no bairro João Alves em Cruzeiro do Su
-  - ContilNet informa: Criminosos rendem clientes e assaltam distribuidora no bairro João Alves em Cruzeiro do Sul
-- Justiça visita ocupação de casa em casa e discute solução para 20 famílias em Cruzeiro do Sul
-  - Justiça visita ocupação de casa em casa e discute solução para 20 famílias em Cruzeiro do Sul: veja os pontos 
-  - Entenda justiça visita ocupação de casa em casa e discute solução para 20 famílias em Cruzeiro do Sul
-  - Juruá Online informa: Justiça visita ocupação de casa em casa e discute solução para 20 famílias em Cruzeiro d
-- Acre tem a terceira gasolina mais cara do Brasil, com litro médio a R$ 7,40, aponta ANP
-  - Acre tem a terceira gasolina mais cara do Brasil, com litro médio a R$ 7,40, aponta ANP: veja os pontos princi
-  - O que se sabe sobre acre tem a terceira gasolina mais cara do Brasil, com litro médio a R$ 7,40, aponta ANP
-  - Juruá Online informa: Acre tem a terceira gasolina mais cara do Brasil, com litro médio a R$ 7,40, aponta ANP
-- Governo do Acre paga parcela atrasada há 3 meses a escolas conveniadas em Cruzeiro do Sul
-  - Governo do Acre paga parcela atrasada há 3 meses a escolas conveniadas em Cruzeiro do Sul: veja os pontos prin
-  - O que se sabe sobre governo do Acre paga parcela atrasada há 3 meses a escolas conveniadas em Cruzeiro do Sul
-  - Juruá Online informa: Governo do Acre paga parcela atrasada há 3 meses a escolas conveniadas em Cruzeiro do Su
-- Governo anuncia prêmio de R$ 27,3 milhões para mais de 12 mil profissionais da educação no Acre
-  - Governo anuncia prêmio de R$ 27,3 milhões para mais de 12 mil profissionais da educação no Acre: veja os ponto
-  - Entenda governo anuncia prêmio de R$ 27,3 milhões para mais de 12 mil profissionais da educação no Acre
-  - Juruá Informativo informa: Governo anuncia prêmio de R$ 27,3 milhões para mais de 12 mil profissionais da educ
-- TCE recomenda ao Governo do Acre ampliar controle e transparência sobre cargos comissionados
-  - TCE recomenda ao Governo do Acre ampliar controle e transparência sobre cargos comissionados: veja os pontos p
-  - Entenda tCE recomenda ao Governo do Acre ampliar controle e transparência sobre cargos comissionados
-  - Folha do Acre informa: TCE recomenda ao Governo do Acre ampliar controle e transparência sobre cargos comissio
-- Suspeito de tentativa de feminicídio é preso após ataque com faca em Cruzeiro do Sul
-  - Suspeito de tentativa de feminicídio é preso após ataque com faca em Cruzeiro do Sul: veja os pontos principai
-  - O que se sabe sobre suspeito de tentativa de feminicídio é preso após ataque com faca em Cruzeiro do Sul
-  - Juruá Online informa: Suspeito de tentativa de feminicídio é preso após ataque com faca em Cruzeiro do Sul
-- Servidores do Acre recebem salário de novembro antecipado nesta sexta-feira e já podem sacar
-  - Servidores do Acre recebem salário de novembro antecipado nesta sexta-feira e já podem sacar: veja os pontos p
-  - Entenda servidores do Acre recebem salário de novembro antecipado nesta sexta-feira e já podem sacar
-  - Juruá Informativo informa: Servidores do Acre recebem salário de novembro antecipado nesta sexta-feira e já po
+- Prefeito Zequinha Lima passa por cirurgia em Brasília após derrame pleural e já retorna a Cruzeiro do Sul
+  - Prefeito Zequinha Lima passa por cirurgia em Brasília após derrame pleural e já retorna a Cruzeiro do Sul: vej
+  - Entenda prefeito Zequinha Lima passa por cirurgia em Brasília após derrame pleural e já retorna a Cruzeiro do 
+  - Juruá Informativo informa: Prefeito Zequinha Lima passa por cirurgia em Brasília após derrame pleural e já ret
+- Caminhoneiro leva três horas para rodar 14 km na BR-364 e critica balanças do DNIT em meio à buraqueira
+  - Caminhoneiro leva três horas para rodar 14 km na BR-364 e critica balanças do DNIT em meio à buraqueira: veja 
+  - Entenda caminhoneiro leva três horas para rodar 14 km na BR-364 e critica balanças do DNIT em meio à buraqueir
+  - ac24horas informa: Caminhoneiro leva três horas para rodar 14 km na BR-364 e critica balanças do DNIT em meio 
+- MPAC cobra funcionamento 24 horas do CAPS em Cruzeiro do Sul e Estado pode levar multa de R$ 30 mil
+  - MPAC cobra funcionamento 24 horas do CAPS em Cruzeiro do Sul e Estado pode levar multa de R$ 30 mil: veja os p
+  - O que se sabe sobre mPAC cobra funcionamento 24 horas do CAPS em Cruzeiro do Sul e Estado pode levar multa de 
+  - Juruá Online informa: MPAC cobra funcionamento 24 horas do CAPS em Cruzeiro do Sul e Estado pode levar multa d
+- Vigilantes perseguem e atiram contra homem armado dentro do campus da Ufac; suspeito fugiu
+  - Vigilantes perseguem e atiram contra homem armado dentro do campus da Ufac; suspeito fugiu: veja os pontos pri
+  - O que se sabe sobre vigilantes perseguem e atiram contra homem armado dentro do campus da Ufac; suspeito fugiu
+  - g1 Acre informa: Vigilantes perseguem e atiram contra homem armado dentro do campus da Ufac; suspeito fugiu
+- Após lutar na Ucrânia, cruzeirense volta a Cruzeiro do Sul e faz alerta sobre salários prometidos
+  - Após lutar na Ucrânia, cruzeirense volta a Cruzeiro do Sul e faz alerta sobre salários prometidos: veja os pon
+  - O que se sabe sobre após lutar na Ucrânia, cruzeirense volta a Cruzeiro do Sul e faz alerta sobre salários pro
+  - Juruá Informativo informa: Após lutar na Ucrânia, cruzeirense volta a Cruzeiro do Sul e faz alerta sobre salár
+- Procon e MPAC fiscalizam postos de combustível em Cruzeiro do Sul, Mâncio Lima e Rodrigues Alves
+  - Procon e MPAC fiscalizam postos de combustível em Cruzeiro do Sul, Mâncio Lima e Rodrigues Alves: veja os pont
+  - O que se sabe sobre procon e MPAC fiscalizam postos de combustível em Cruzeiro do Sul, Mâncio Lima e Rodrigues
+  - Voz do Norte informa: Procon e MPAC fiscalizam postos de combustível em Cruzeiro do Sul, Mâncio Lima e Rodrigu
+- Passagem aérea para Jordão sobe para R$ 2 mil por trecho em meio à seca do Rio Tarauacá
+  - Passagem aérea para Jordão sobe para R$ 2 mil por trecho em meio à seca do Rio Tarauacá: veja os pontos princi
+  - Entenda passagem aérea para Jordão sobe para R$ 2 mil por trecho em meio à seca do Rio Tarauacá
+  - ContilNet informa: Passagem aérea para Jordão sobe para R$ 2 mil por trecho em meio à seca do Rio Tarauacá
+- Covid-19 recua no Acre em 2026, mas apresenta salto de 17 para 593 casos em um mês
+  - Covid-19 recua no Acre em 2026, mas apresenta salto de 17 para 593 casos em um mês: veja os pontos principais
+  - Entenda covid-19 recua no Acre em 2026, mas apresenta salto de 17 para 593 casos em um mês
+  - Jurua Informativo WP informa: Covid-19 recua no Acre em 2026, mas apresenta salto de 17 para 593 casos em um m
+- Pai teria tentado atirar no irmão, mas acabou atingindo o próprio filho de 15 anos no Acre
+  - Pai teria tentado atirar no irmão, mas acabou atingindo o próprio filho de 15 anos no Acre: veja os pontos pri
+  - O que se sabe sobre pai teria tentado atirar no irmão, mas acabou atingindo o próprio filho de 15 anos no Acre
+  - Jurua Informativo WP informa: Pai teria tentado atirar no irmão, mas acabou atingindo o próprio filho de 15 an
+- Motociclista embriagado bate em carro e fica ferido em Rio Branco
+  - Motociclista embriagado bate em carro e fica ferido em Rio Branco: veja os pontos principais
+  - O que se sabe sobre motociclista embriagado bate em carro e fica ferido em Rio Branco
+  - Jurua Informativo WP informa: Motociclista embriagado bate em carro e fica ferido em Rio Branco
+- Sábado tem sol, calor de até 34°C e chuvas pontuais no Acre
+  - Sábado tem sol, calor de até 34°C e chuvas pontuais no Acre: veja os pontos principais
+  - Entenda sábado tem sol, calor de até 34°C e chuvas pontuais no Acre
+  - ContilNet Noticias informa: Sábado tem sol, calor de até 34°C e chuvas pontuais no Acre
+- Acre tem desigualdade de renda no mesmo nível do Brasil, mas rendimento per capita é 40% menor
+  - Acre tem desigualdade de renda no mesmo nível do Brasil, mas rendimento per capita é 40% menor: veja os pontos
+  - O que se sabe sobre acre tem desigualdade de renda no mesmo nível do Brasil, mas rendimento per capita é 40% m
+  - ContilNet Noticias informa: Acre tem desigualdade de renda no mesmo nível do Brasil, mas rendimento per capita
 
 ## Formatos especiais seguros
-- guia de servico: Governo anuncia prêmio de R$ 27,3 milhões para mais de 12 mil profissionais da educação no Acre
+- guia de impacto no bolso: Passagem aérea para Jordão sobe para R$ 2 mil por trecho em meio à seca do Rio Tarauacá
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- guia de impacto no bolso: Servidores do Acre recebem salário de novembro antecipado nesta sexta-feira e já podem sacar
+- linha do tempo curta: Sábado tem sol, calor de até 34°C e chuvas pontuais no Acre
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- linha do tempo curta: Taxa de desemprego fica em 5,1% no trimestre encerrado em outubro
+- guia de servico: Atletas do Acre conquistam 13 pódios na segunda semana das Paralimpíadas
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- agenda visual: Rádio Nacional transmite Fluminense e Cruzeiro pelo Brasileirão
+- guia de servico: Preço da cartela ovos cai em Rio Branco, aponta levantamento
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- linha do tempo curta: Receita Federal no Rio apreende encomendas com drogas nos Correios
+- agenda visual: Capital Inicial confirma show em Rio Branco para março de 2027; venda de ingressos começa em dezembro
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- linha do tempo curta: Disputa por terras raras gera angústia e impacto ambiental na Bahia
+- agenda visual: Simaria Mendes tem show anunciado em Rio Branco para 2027
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- linha do tempo curta: Quem é Luislo, cantor venezuelano flagrado aos beijos com Marina Sena
+- guia de impacto no bolso: Acreanos não terão cobrança extra na conta de luz em dezembro; bandeira verde segue pelo 3º mês
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- guia de servico: Estrangeiros controlam principais projetos de terras raras do Brasil, revela estudo
+- agenda visual: Alerta climático: Super El Niño pode agravar seca na Amazônia, reduzir chuvas no Acre e ameaçar rios, pesca e produção de energia
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- guia de impacto no bolso: ‘Trabuco’ na cara da economia: a serviço da oligarquia financeira, Luiz Inácio entrega a Fazenda a banqueiro do Bradesco
+- guia de servico: Atletas acreanos se destacam e conquistam medalhas nas Paralimpíadas Escolares em São Paulo
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- guia de servico: Mailza anuncia pagamento de prêmio de valorização a mais de 12 mil servidores da educação do Acre
+- guia de impacto no bolso: Ovo fica mais barato em Rio Branco em novembro
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- agenda visual: Rafinha comenta declaração de Crespo sobre os 45 pontos no São Paulo
+- agenda visual: Final de campeonato de poesia falada define representante do AC para competição nacional
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- agenda visual: Vila Nova e Atlético-GO fazem clássico pelo acesso à Série A do Brasileirão
+- agenda visual: Campeonato Acreano de Kung Fu reúne 500 atletas em Rio Branco; 10 lutas de K1/Sanda profissional acontecem neste sábado
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.

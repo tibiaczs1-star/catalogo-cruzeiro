@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "startedAt": "2026-11-27T15:26:45.115Z",
-  "finishedAt": "2026-11-27T15:27:01.049Z",
-  "capturedItems": 824,
-  "capturedToday": 489,
+  "startedAt": "2026-11-28T14:52:14.264Z",
+  "finishedAt": "2026-11-28T14:52:28.513Z",
+  "capturedItems": 800,
+  "capturedToday": 394,
   "activeWindowItems": 500,
   "archiveItems": 2000,
   "reports": [
@@ -37,10 +37,9 @@
     },
     {
       "source": "acre-in-foco",
-      "ok": true,
-      "count": 24,
-      "blocked": 0,
-      "mode": "wordpress-json"
+      "ok": false,
+      "count": 0,
+      "error": "This operation was aborted"
     },
     {
       "source": "acrenews",
@@ -367,7 +366,7 @@
     {
       "source": "mpac",
       "ok": true,
-      "count": 2,
+      "count": 5,
       "blocked": 0,
       "mode": "official-home-headlines"
     },
@@ -408,10 +407,9 @@
     },
     {
       "source": "oriobranco",
-      "ok": true,
-      "count": 10,
-      "blocked": 0,
-      "mode": "rss"
+      "ok": false,
+      "count": 0,
+      "error": "This operation was aborted"
     },
     {
       "source": "pcac",
