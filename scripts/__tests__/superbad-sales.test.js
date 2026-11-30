@@ -79,7 +79,7 @@ test("unconfigured admin password fails closed across session, login, and admin 
   assert.equal(ordersRes.data.ok, false);
 });
 
-test("manual Pix order locks price at R$ 350,00 and protects order lookup with order_secret", async (t) => {
+test("manual Pix order locks price at R$ 1000,00 and protects order lookup with order_secret", async (t) => {
   const { reqJson } = await startFixture(t);
 
   const badReq = await reqJson("/api/superbad/orders", {
@@ -98,7 +98,7 @@ test("manual Pix order locks price at R$ 350,00 and protects order lookup with o
   });
   assert.equal(badEdition.status, 400);
 
-  // Attempt client-side price tampering — must be ignored and locked to 35000.
+  // Attempt client-side price tampering — must be ignored and locked to 100000.
   const created = await reqJson("/api/superbad/orders", {
     method: "POST",
     body: JSON.stringify({
@@ -115,13 +115,13 @@ test("manual Pix order locks price at R$ 350,00 and protects order lookup with o
   assert.ok(order.order_id.startsWith("SB-"));
   assert.ok(order.order_secret.length >= 20);
   assert.equal(order.status, "pending_pix");
-  assert.equal(order.amount_centavos, 35000);
-  assert.equal(order.amount_display, "R$ 350,00");
+  assert.equal(order.amount_centavos, 100000);
+  assert.equal(order.amount_display, "R$ 1000,00");
   assert.equal(order.requested_edition, "superbad");
   assert.equal(order.payment_provider, "pix_manual");
   assert.equal(order.pix.key, "68 99226-9296");
   assert.equal(order.pix.recipient, "Raiane Leoncio");
-  assert.match(order.pix.brcode, /5406350\.00/);
+  assert.match(order.pix.brcode, /54071000\.00/);
   assert.match(order.pix.qr_data_url, /^data:image\/png;base64,/);
   assert.match(order.whatsapp_url, /^https:\/\/wa\.me\/5568992269296\?text=/);
 
@@ -472,7 +472,7 @@ test("admin release upload and listing require session, validate PK ZIP signatur
   });
   assert.equal(listEmpty.status, 200);
   assert.equal(listEmpty.data.releases_dir_configured, true);
-  assert.equal(listEmpty.data.releases.length, 9);
+  assert.equal(listEmpty.data.releases.length, 10);
   assert.ok(listEmpty.data.releases.every((r) => r.exists === false));
 
   // Reject invalid edition, bad content-type, non-ZIP body, and oversized upload.
@@ -649,4 +649,18 @@ test("a paused store rejects new orders before payment generation", async (t) =>
   const result = await reqJson("/api/superbad/orders", { method: "POST", body: "{}" });
   assert.equal(result.status, 503);
   assert.equal(result.data.code, "SALES_PAUSED");
+});
+
+test("White Label is a real R$ 3000 plan with founder-tier gates", async (t) => {
+  const { reqJson } = await startFixture(t, { env: {} });
+  const result = await reqJson("/api/superbad/plans");
+  assert.equal(result.status, 200);
+  const wl = result.data.plans.find((p) => p.edition === "white_label");
+  assert.ok(wl, "white_label deve existir no catálogo público");
+  assert.equal(wl.amountCentavos, 300_000);
+  assert.equal(wl.amountDisplay, "R$ 3000,00");
+  assert.equal(wl.tier, "founder");
+  assert.equal(wl.tierCode, "FND");
+  assert.ok(wl.unlockedModes.includes("founder-vip"));
+  assert.ok(wl.freeProvidersIncluded.includes("nvidia-full-38"));
 });

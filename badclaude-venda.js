@@ -22,18 +22,18 @@ const path = require("path");
 const crypto = require("crypto");
 
 const PLANOS = {
-  basic: { id: "basic", tier: "client-basic", nome: "Cliente Básico", preco: 79, duracao: "7 dias (Harness CLI + BYOK)", horas: 168 },
-  mid: { id: "mid", tier: "client-mid", nome: "Cliente Studio", preco: 179, duracao: "30 dias (9 Estações + Create/Voz + APIs Grátis)", horas: 720 },
-  superbad: { id: "superbad", tier: "client-mid", nome: "BadClaude SuperBad", preco: 350, duracao: "30 dias (2 PCs + OpenInfinite + BadBot)", horas: 720 },
-  founder: { id: "founder", tier: "founder", nome: "Edição Fundador", preco: 690, duracao: "30 dias (VIP Total + 38 NVIDIA + OpenInfinite)", horas: 720 },
+  basic: { id: "basic", tier: "client-basic", nome: "Cliente Básico", preco: 199, duracao: "7 dias (Harness CLI + BYOK)", horas: 168 },
+  mid: { id: "mid", tier: "client-mid", nome: "Cliente Studio", preco: 499, duracao: "30 dias (9 Estações + Create/Voz + APIs Grátis)", horas: 720 },
+  superbad: { id: "superbad", tier: "client-mid", nome: "BadClaude SuperBad", preco: 1000, duracao: "30 dias (2 PCs + OpenInfinite + BadBot)", horas: 720 },
+  founder: { id: "founder", tier: "founder", nome: "Edição Fundador", preco: 1499, duracao: "30 dias (VIP Total + 38 NVIDIA + OpenInfinite)", horas: 720 },
   // Aliases legados redirecionados para os mesmos planos ativos no PIX oficial
-  dez: { id: "dez", tier: "client-basic", nome: "Passe Rápido", preco: 10, duracao: "8 horas", horas: 8 },
-  dia: { id: "dia", tier: "client-basic", nome: "1 Dia", preco: 20, duracao: "24 horas", horas: 24 },
-  semana: { id: "semana", tier: "client-basic", nome: "Cliente Básico (7d)", preco: 79, duracao: "168 horas", horas: 168 },
-  quinzena: { id: "quinzena", tier: "client-mid", nome: "Studio Quinzena", preco: 100, duracao: "360 horas", horas: 360 },
-  mes: { id: "mes", tier: "client-mid", nome: "Cliente Studio (30d)", preco: 179, duracao: "720 horas", horas: 720 },
-  bilhao: { id: "bilhao", tier: "client-mid", nome: "BadClaude SuperBad", preco: 350, duracao: "30 dias completos", horas: 720 },
-  fundador: { id: "fundador", tier: "founder", nome: "Edição Fundador", preco: 690, duracao: "30 dias blindados", horas: 720 },
+  dez: { id: "dez", tier: "client-basic", nome: "Passe Rápido", preco: 199, duracao: "8 horas", horas: 8 },
+  dia: { id: "dia", tier: "client-basic", nome: "1 Dia", preco: 249, duracao: "24 horas", horas: 24 },
+  semana: { id: "semana", tier: "client-basic", nome: "Cliente Básico (7d)", preco: 199, duracao: "168 horas", horas: 168 },
+  quinzena: { id: "quinzena", tier: "client-mid", nome: "Studio Quinzena", preco: 299, duracao: "360 horas", horas: 360 },
+  mes: { id: "mes", tier: "client-mid", nome: "Cliente Studio (30d)", preco: 499, duracao: "720 horas", horas: 720 },
+  bilhao: { id: "bilhao", tier: "client-mid", nome: "BadClaude SuperBad", preco: 1000, duracao: "30 dias completos", horas: 720 },
+  fundador: { id: "fundador", tier: "founder", nome: "Edição Fundador", preco: 1499, duracao: "30 dias blindados", horas: 720 },
 };
 
 const JANELA_MS = 30 * 60 * 1000;

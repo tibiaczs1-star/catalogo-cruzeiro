@@ -1023,6 +1023,7 @@
       .wrap { padding: 16px 14px 36px; gap: 18px; }
     }
   </style>
+  <link rel="stylesheet" href="/polish.css" />
 </head>
 <body>
   <a href="#topo" class="skip-link">Pular para o conteúdo principal</a>
@@ -1260,22 +1261,22 @@
             <div class="pyramid-caption">Capacidade liberada por nível (v6.9.0)</div>
             <div class="pyramid-bars" aria-label="Gráfico de evolução por plano">
               <div class="p-col b1">
-                <span class="p-val">R$ 79</span>
+                <span class="p-val">R$ 199</span>
                 <div class="p-bar"></div>
                 <span class="p-lbl">Essencial<br/>CLI Leve</span>
               </div>
               <div class="p-col b2">
-                <span class="p-val">R$ 179</span>
+                <span class="p-val">R$ 499</span>
                 <div class="p-bar"></div>
                 <span class="p-lbl">Studio<br/>9 Estações</span>
               </div>
               <div class="p-col b3">
-                <span class="p-val">R$ 350</span>
+                <span class="p-val">R$ 1000</span>
                 <div class="p-bar"></div>
                 <span class="p-lbl">Cockpit Pro<br/>+Infinite</span>
               </div>
               <div class="p-col b4">
-                <span class="p-val">R$ 690</span>
+                <span class="p-val">R$ 1499</span>
                 <div class="p-bar"></div>
                 <span class="p-lbl">VIP<br/>52 NVIDIA</span>
               </div>
@@ -1301,7 +1302,7 @@
               <div class="note-ico" aria-hidden="true">🍎</div>
               <div>
                 <h4>OpenInfinite Nativizado (3º Preço → VIP)</h4>
-                <p>Quem assina <b>Cockpit Pro (R$ 350)</b> ou <b>Fundador VIP (R$ 690)</b> ganha OpenInfinite + Infinite Code nativos na aba Jailbreaks.</p>
+                <p>Quem assina <b>Cockpit Pro (R$ 1000)</b> ou <b>Fundador VIP (R$ 1499)</b> ganha OpenInfinite + Infinite Code nativos na aba Jailbreaks.</p>
               </div>
             </div>
           </div>
@@ -1372,7 +1373,7 @@
               </div>
               <span class="plan-meta">7d · 1 PC</span>
             </div>
-            <div class="plan-price">R$ 79 <small>/ licença</small></div>
+            <div class="plan-price">R$ 199 <small>/ licença</small></div>
             <p class="plan-desc">Harness CLI + Chat limpo para notebooks básicos, zero peso.</p>
             <ul class="plan-list">
               <li class="ok">Harness CLI + Chat direto</li>
@@ -1396,7 +1397,7 @@
               </div>
               <span class="plan-meta">30d · 1 PC</span>
             </div>
-            <div class="plan-price">R$ 179 <small>/ 30 dias</small></div>
+            <div class="plan-price">R$ 499 <small>/ 30 dias</small></div>
             <p class="plan-desc">9 estações no Harness Desktop, BadBot integrado, Vídeo 2D e Voz PT-BR R$ 0,00.</p>
             <ul class="plan-list">
               <li class="ok">Harness Desktop (9 Estações + Composer SVG)</li>
@@ -1420,7 +1421,7 @@
               </div>
               <span class="plan-meta" style="background:rgba(255,30,66,0.18);color:#fda4af;">30d · 2 PCs</span>
             </div>
-            <div class="plan-price">R$ 350 <small>/ 30 dias</small></div>
+            <div class="plan-price">R$ 1000 <small>/ 30 dias</small></div>
             <p class="plan-desc">Produção pesada: OpenInfinite Puro (11 modelos 200K–1M ctx) + Create PNG/MP4 no Win e Mac.</p>
             <ul class="plan-list">
               <li class="ok">Tudo do Studio em <strong>até 2 PCs (Win + Mac)</strong></li>
@@ -1444,7 +1445,7 @@
               </div>
               <span class="plan-meta">TUDO ON</span>
             </div>
-            <div class="plan-price" style="color:#fde047;">R$ 690 <small>/ VIP</small></div>
+            <div class="plan-price" style="color:#fde047;">R$ 1499 <small>/ VIP</small></div>
             <p class="plan-desc" style="color:#e2e8f0;"><strong>Acesso absoluto sem travas.</strong> Todos os motores e updates na frente.</p>
             <ul class="plan-list">
               <li class="ok"><strong>Todos os 38 modelos gratuitos NVIDIA Build</strong></li>
@@ -1513,10 +1514,10 @@
           <div class="field">
             <label for="ordPlan">Plano Desejado</label>
             <select id="ordPlan">
-              <option value="founder">✳ Fundador VIP — R$ 690,00 (38 NVIDIA + OpenInfinite VIP)</option>
-              <option value="superbad" selected>✴ Cockpit Pro (SuperBad) — R$ 350,00 (2 PCs + OpenInfinite + BadBot)</option>
-              <option value="mid">❖ BadCode Studio — R$ 179,00 (9 Estações + Create + Vídeo 2D)</option>
-              <option value="basic">✦ Essencial (Básico) — R$ 79,00 (Harness CLI Leve)</option>
+              <option value="founder">✳ Fundador VIP — R$ 1499,00 (38 NVIDIA + OpenInfinite VIP)</option>
+              <option value="superbad" selected>✴ Cockpit Pro (SuperBad) — R$ 1000,00 (2 PCs + OpenInfinite + BadBot)</option>
+              <option value="mid">❖ BadCode Studio — R$ 499,00 (9 Estações + Create + Vídeo 2D)</option>
+              <option value="basic">✦ Essencial (Básico) — R$ 199,00 (Harness CLI Leve)</option>
             </select>
           </div>
           <div class="field">
@@ -1537,7 +1538,7 @@
           <div id="orderPixQrWrap" style="text-align:center;"></div>
           <div class="field" style="margin:6px 0 0;">
             <label for="ordReceiptNote">Enviar Comprovante / Identificador do PIX</label>
-            <input id="ordReceiptNote" type="text" placeholder="Ex.: PIX enviado agora por João - R$ 350" />
+            <input id="ordReceiptNote" type="text" placeholder="Ex.: PIX enviado agora por João - R$ 1000" />
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button type="button" class="btn emerald sm" id="btnSendReceipt">✓ Enviar Comprovante</button>
@@ -1589,7 +1590,7 @@
           </div>
           <h3 style="font-size:18px;font-weight:800;color:#ffffff;margin-bottom:4px;">Quer apenas o App OpenInfinite + Gateway HY4 isolado?</h3>
           <p style="font-size:13px;color:#cbd5e1;max-width:68ch;">
-            O <strong>OpenInfinite v6.1</strong> também é vendido separadamente para quem quer só o roteador HY4 e Jailbreaks enxutos. <em>Dentro do BadClaude, o pacote nativo completo (OpenInfinite + Infinite Code) já vai destravado a partir do <strong>3º preço (Cockpit Pro R$ 350)</strong> até o <strong>Fundador VIP (R$ 690)</strong>.</em>
+            O <strong>OpenInfinite v6.1</strong> também é vendido separadamente para quem quer só o roteador HY4 e Jailbreaks enxutos. <em>Dentro do BadClaude, o pacote nativo completo (OpenInfinite + Infinite Code) já vai destravado a partir do <strong>3º preço (Cockpit Pro R$ 1000)</strong> até o <strong>Fundador VIP (R$ 1499)</strong>.</em>
           </p>
         </div>
       </div>
@@ -1722,7 +1723,7 @@
             'Conecta Pool Gratuito (R$ 0,00), OpenInfinite, Astra e Super Powers com monitoramento ao vivo.',
             'Você pode trocar qualquer chave depois ou alternar motores sem reiniciar o app.'
           ],
-          footer: 'CLI leve incluso desde o plano Essencial (R$ 79)'
+          footer: 'CLI leve incluso desde o plano Essencial (R$ 199)'
         },
         video: {
           title: '🎬 BadClaude Create Studio + Voz em Português a R$ 0,00',
@@ -1732,15 +1733,15 @@
             'Motor local + Smart Pool gratuito economiza centenas de reais todo mês.',
             'Tudo dentro das 9 estações do Harness Desktop BadClaude.'
           ],
-          footer: 'Liberado a partir do BadCode Studio (R$ 179)'
+          footer: 'Liberado a partir do BadCode Studio (R$ 499)'
         },
         nvidia: {
           title: '🟢 38 Modelos NVIDIA Build + OpenInfinite Nativo',
           bullets: [
-            'Essencial (R$ 79): Harness CLI leve + OpenRouter (:free).',
-            'BadCode Studio (R$ 179): 9 Estações + BadBot + Create/Vídeo 2D + Google AI Studio + OmniRouter + 229 Locais.',
-            'Cockpit Pro (R$ 350): 21 NVIDIA Free + 9Router + Swarm em 2 PCs + OpenInfinite embutido.',
-            'Fundador VIP (R$ 690): TODOS os 38 modelos gratuitos NVIDIA Build + 14 Bio/NIM destravados!'
+            'Essencial (R$ 199): Harness CLI leve + OpenRouter (:free).',
+            'BadCode Studio (R$ 499): 9 Estações + BadBot + Create/Vídeo 2D + Google AI Studio + OmniRouter + 229 Locais.',
+            'Cockpit Pro (R$ 1000): 21 NVIDIA Free + 9Router + Swarm em 2 PCs + OpenInfinite embutido.',
+            'Fundador VIP (R$ 1499): TODOS os 38 modelos gratuitos NVIDIA Build + 14 Bio/NIM destravados!'
           ],
           footer: 'OpenInfinite nativo entra do 3º preço (Cockpit Pro) ao Fundador VIP'
         },

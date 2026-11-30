@@ -41,15 +41,16 @@ const PRICING_REFERENCE = Object.freeze({
 
 const TELEMETRY_PROFILES = Object.freeze({
   demo: { profile: "demo", label: "Demo 1h Grátis", planCostBrl: 0 },
-  infinito: { profile: "infinito", label: "OpenInfinite Windows (R$ 99)", planCostBrl: 99 },
-  pro: { profile: "pro", label: "OpenInfinite Pro Multi-OS + Hermes (R$ 159)", planCostBrl: 159 },
-  infinite_claude: { profile: "infinite_claude", label: "InfiniteClaude v6.2 Multi-OS + Claude Code (R$ 199)", planCostBrl: 199 },
-  infinite_max: { profile: "infinite_max", label: "InfiniteClaude v6.2 Max Multi-CLI (R$ 249)", planCostBrl: 249 },
-  superbad: { profile: "superbad", label: "Cockpit Pro SuperBad (R$ 350)", planCostBrl: 350 },
-  founder: { profile: "founder", label: "Fundador VIP (R$ 690)", planCostBrl: 690 },
+  infinito: { profile: "infinito", label: "OpenInfinite Windows (R$ 249)", planCostBrl: 249 },
+  pro: { profile: "pro", label: "OpenInfinite Pro Multi-OS + Hermes (R$ 399)", planCostBrl: 399 },
+  infinite_claude: { profile: "infinite_claude", label: "InfiniteClaude v6.2 Multi-OS + Claude Code (R$ 599)", planCostBrl: 599 },
+  infinite_max: { profile: "infinite_max", label: "InfiniteClaude v6.2 Max Multi-CLI (R$ 799)", planCostBrl: 799 },
+  superbad: { profile: "superbad", label: "Cockpit Pro SuperBad (R$ 1000)", planCostBrl: 1000 },
+  founder: { profile: "founder", label: "Fundador VIP (R$ 1499)", planCostBrl: 1499 },
+  white_label: { profile: "white_label", label: "White Label Empresarial (R$ 3000)", planCostBrl: 3000 },
   editor: { profile: "editor", label: "Editor Master", planCostBrl: 0 },
 });
-const TELEMETRY_PROFILE_ORDER = Object.freeze(["demo", "infinito", "pro", "infinite_claude", "infinite_max", "superbad", "founder", "editor"]);
+const TELEMETRY_PROFILE_ORDER = Object.freeze(["demo", "infinito", "pro", "infinite_claude", "infinite_max", "superbad", "founder", "white_label", "editor"]);
 
 const DEFAULT_LICENSE_PUBLIC_KEY_PEM = [
   "-----BEGIN PUBLIC KEY-----",
@@ -63,8 +64,8 @@ const EDITION_PLANS = Object.freeze({
     tier: "client-basic",
     tierCode: "BSC",
     label: "BadClaude Básico",
-    amountCentavos: 7_900,
-    amountDisplay: "R$ 79,00",
+    amountCentavos: 19_900,
+    amountDisplay: "R$ 199,00",
     defaultDays: 7,
     defaultMaxHwids: 1,
     unlockedModes: ["essential", "badcode", "cockpit-pro"],
@@ -76,8 +77,8 @@ const EDITION_PLANS = Object.freeze({
     tier: "client-mid",
     tierCode: "MID",
     label: "BadClaude Studio",
-    amountCentavos: 17_900,
-    amountDisplay: "R$ 179,00",
+    amountCentavos: 49_900,
+    amountDisplay: "R$ 499,00",
     defaultDays: 30,
     defaultMaxHwids: 1,
     unlockedModes: ["essential", "badcode", "cockpit-pro"],
@@ -89,8 +90,8 @@ const EDITION_PLANS = Object.freeze({
     tier: "client-basic",
     tierCode: "BSC",
     label: "BadClaudio Beta",
-    amountCentavos: 35_000,
-    amountDisplay: "R$ 350,00",
+    amountCentavos: 100_000,
+    amountDisplay: "R$ 1000,00",
     defaultDays: 30,
     defaultMaxHwids: 1,
     unlockedModes: ["essential", "badcode", "cockpit-pro"],
@@ -102,8 +103,8 @@ const EDITION_PLANS = Object.freeze({
     tier: "client-mid",
     tierCode: "MID",
     label: "BadClaudio SuperBad",
-    amountCentavos: 35_000,
-    amountDisplay: "R$ 350,00",
+    amountCentavos: 100_000,
+    amountDisplay: "R$ 1000,00",
     defaultDays: 30,
     defaultMaxHwids: 2,
     unlockedModes: ["essential", "badcode", "cockpit-pro"],
@@ -115,21 +116,34 @@ const EDITION_PLANS = Object.freeze({
     tier: "founder",
     tierCode: "FND",
     label: "BadClaude Fundador",
-    amountCentavos: 69_000,
-    amountDisplay: "R$ 690,00",
+    amountCentavos: 149_900,
+    amountDisplay: "R$ 1499,00",
     defaultDays: 30,
     defaultMaxHwids: 1,
     unlockedModes: ["essential", "badcode", "cockpit-pro", "founder-vip"],
     freeProvidersIncluded: ["openrouter", "google", "omnirouter", "ninerouter", "nvidia-full-38", "nvidia-bio-rest-grpc"],
     summary: "BadClaude v6.9.0 TUDO LIBERADO: 9 Estações + BadBot + OpenInfinite VIP + todos os 38 modelos NVIDIA Free (+ 14 Bio/NIM), Google, OpenRouter, OmniRouter, 9Router, 229 locais e cascata imediata Win/Mac.",
   },
+  white_label: {
+    edition: "white_label",
+    tier: "founder",
+    tierCode: "FND",
+    label: "White Label Empresarial (R$ 3000)",
+    amountCentavos: 300_000,
+    amountDisplay: "R$ 3000,00",
+    defaultDays: 30,
+    defaultMaxHwids: 1,
+    unlockedModes: ["essential", "badcode", "cockpit-pro", "founder-vip"],
+    freeProvidersIncluded: ["openrouter", "google", "omnirouter", "ninerouter", "nvidia-full-38", "nvidia-bio-rest-grpc"],
+    summary: "White Label para empresas (R$ 3000): marca própria e distribuição comercial conforme contrato. Inclui o mesmo conjunto de recursos do Fundador VIP; licença emitida no formato BC5-FND com edição white_label.",
+  },
   infinite: {
     edition: "infinite",
     tier: "infinite-basic",
     tierCode: "INF",
     label: "OpenInfinite Windows (1 Mês)",
-    amountCentavos: 9_900,
-    amountDisplay: "R$ 99,00",
+    amountCentavos: 24_900,
+    amountDisplay: "R$ 249,00",
     defaultDays: 30,
     defaultMaxHwids: 1,
     unlockedModes: ["essential"],
@@ -142,8 +156,8 @@ const EDITION_PLANS = Object.freeze({
     tierCode: "PRO",
     prefixFamily: "OI6",
     label: "OpenInfinite macOS & Multi (1 Mês)",
-    amountCentavos: 15_900,
-    amountDisplay: "R$ 159,00",
+    amountCentavos: 39_900,
+    amountDisplay: "R$ 399,00",
     defaultDays: 30,
     defaultMaxHwids: 2,
     unlockedModes: ["essential", "cockpit-pro"],
@@ -156,8 +170,8 @@ const EDITION_PLANS = Object.freeze({
     tierCode: "PRO",
     prefixFamily: "IC6",
     label: "InfiniteClaude v6.2 Multi-OS + Claude Code (1 Mês)",
-    amountCentavos: 19_900,
-    amountDisplay: "R$ 199,00",
+    amountCentavos: 59_900,
+    amountDisplay: "R$ 599,00",
     defaultDays: 30,
     defaultMaxHwids: 3,
     unlockedModes: ["essential", "cockpit-pro", "claude-code-v1", "hermes-pro"],
@@ -170,8 +184,8 @@ const EDITION_PLANS = Object.freeze({
     tierCode: "MAX",
     prefixFamily: "IC6",
     label: "InfiniteClaude v6.2 Max Multi-CLI Total (1 Mês)",
-    amountCentavos: 24_900,
-    amountDisplay: "R$ 249,00",
+    amountCentavos: 79_900,
+    amountDisplay: "R$ 799,00",
     defaultDays: 30,
     defaultMaxHwids: 5,
     unlockedModes: ["essential", "cockpit-pro", "claude-code-v1", "hermes-pro", "multi-cli-max"],
@@ -187,6 +201,7 @@ const PRIVATE_RELEASE_LIST_EDITIONS = Object.freeze([
   "beta",
   "superbad",
   "founder",
+  "white_label",
   "infinite",
   "infinite_pro",
   "infinite_claude",
@@ -206,6 +221,7 @@ const CANONICAL_RELEASE_FILES = {
   beta: "BadClaudio-Desktop-Beta.zip",
   superbad: "BadClaudio-Desktop-SuperBad.zip",
   founder: "BadClaude-Founder-Desktop.zip",
+  white_label: "BadClaude-Founder-Desktop.zip",
   infinite: "OpenInfinite-Client-v6.1-Portable.zip",
   infinite_pro: "OpenInfinite-Client-v6.1-Portable.zip",
   infinite_claude: "InfiniteClaude-Client-v6.2-Portable.zip",
@@ -218,6 +234,7 @@ const EDITION_RELEASE_FILES = {
   beta: ["BadClaudio-Desktop-Beta.zip", "Badclaude-Beta.zip", "BadClaudio-Beta.zip"],
   superbad: ["BadClaudio-Desktop-SuperBad.zip", "Badclaude-SuperBad.zip", "BadClaudio-SuperBad.zip"],
   founder: ["BadClaude-Founder-Desktop.zip", "BadClaude-Founder-v6.4-Portable.zip", "BadClaudio-Desktop-SuperBad.zip"],
+  white_label: ["BadClaude-Founder-Desktop.zip", "BadClaude-Founder-v6.4-Portable.zip"],
   infinite: ["OpenInfinite-Client-v6.1-Portable.zip"],
   infinite_pro: ["OpenInfinite-Client-v6.1-Portable.zip"],
   infinite_claude: ["InfiniteClaude-Client-v6.2-Portable.zip", "OpenInfinite-Client-v6.1-Portable.zip"],
@@ -381,6 +398,7 @@ function normalizeTelemetryProfile(rawProfile, fallbackEdition = "", fallbackTie
     }
     if (["pro", "infinite-pro", "infinite_pro", "oi6-pro"].includes(c)) return "pro";
     if (["superbad", "client-mid", "mid", "studio"].includes(c)) return "superbad";
+    if (["white_label", "whitelabel", "white-label"].includes(c)) return "white_label";
     if (["founder", "fundador", "fnd"].includes(c)) return "founder";
     if (["editor", "owner", "owner-master", "admin"].includes(c)) return "editor";
   }
@@ -1186,7 +1204,7 @@ function generateLicenseKey(edition) {
 function buildWhatsappUrl({ whatsappNumber, orderId, requestedEdition, buyerName, amountDisplay }) {
   const plan = EDITION_PLANS[requestedEdition];
   const editionLabel = plan ? plan.label : requestedEdition;
-  const valueLabel = amountDisplay || (plan ? plan.amountDisplay : "R$ 350,00");
+  const valueLabel = amountDisplay || (plan ? plan.amountDisplay : "R$ 1000,00");
   const text = [
     `Olá! Fiz o Pix de ${valueLabel} referente ao pedido ${orderId} (${editionLabel}).`,
     `Nome: ${buyerName}`,

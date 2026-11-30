@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Meus pedidos e licenças · OpenInfinite</title>
-  <meta name="description" content="Consulte pedidos anteriores do OpenInfinite e valide sua licença. As novas compras da edição unificada estão pausadas.">
+  <title>Meus pedidos e licenças · Infinite Zone</title>
+  <meta name="description" content="Consulte pedidos anteriores da Infinite Zone e valide sua licença. As novas compras da edição unificada estão pausadas.">
   <style>
     :root {
       --bg: #070709;
@@ -237,6 +237,7 @@
     @media(max-width:600px){.hero-stage{border-radius:14px}.hero-ctas .btn{min-height:44px}}
       #step3Receipt[hidden] { display: none; }
   </style>
+  <link rel="stylesheet" href="/polish.css" />
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true" focusable="false">
@@ -285,7 +286,7 @@
       <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
         <svg width="48" height="48" style="flex-shrink:0;" viewBox="0 0 120 120" aria-hidden="true"><use href="#izHoodMark" /></svg>
         <div style="flex:1;min-width:240px;">
-          <h1>Área do cliente OpenInfinite</h1>
+          <h1>Área do cliente Infinite Zone</h1>
           <p>Novas compras da edição unificada estão pausadas. Aqui você pode acompanhar um pedido anterior, enviar o comprovante de um pagamento já realizado ou consultar sua licença.</p>
         </div>
       </div>
@@ -412,7 +413,7 @@
         <span id="licenca" aria-hidden="true" style="position:absolute;top:0;"></span>
         <h2 style="font-size:19px;font-weight:800;">Validador de Chave Online</h2>
         <p style="font-size:13.5px;color:var(--ink-secondary);">
-          Cole sua chave do <strong>OpenInfinite</strong> (<code class="mono">OI6-...</code>) ou do <strong>InfiniteClaude</strong> (<code class="mono">IC6-...</code>) para conferir se está ativa antes de colar no programa.
+          Cole sua chave da <strong>Infinite Zone</strong> (<code class="mono">OI6-...</code>) ou do <strong>InfiniteClaude</strong> (<code class="mono">IC6-...</code>) para conferir se está ativa antes de colar no programa.
         </p>
         <div class="plan-hint-box">
           A consulta mostra a situação das chaves emitidas para as edições anteriores.
@@ -603,7 +604,7 @@
           const latest = data.orders.find(order => previousEditions.has(order.requested_edition));
           if (!latest || !latest.order_id) {
             $('myOrdersRestoreNote').style.display = 'block';
-            $('myOrdersRestoreNote').textContent = 'Nenhum pedido anterior de OpenInfinite encontrado nesta conta.';
+            $('myOrdersRestoreNote').textContent = 'Nenhum pedido anterior da Infinite Zone encontrado nesta conta.';
             return;
           }
 
@@ -909,22 +910,23 @@
       $('receiptForm').addEventListener('submit', (ev) => { ev.preventDefault(); submitReceipt(); });
 
       const PLAN_LABELS_BY_EDITION = {
-        infinite_max: 'OpenInfinite Max (5 Máq.)',
-        infinite_claude: 'OpenInfinite Pro com Claude (3 Máq.)',
-        infinite: 'OpenInfinite Windows (1 PC)',
-        infinite_pro: 'OpenInfinite Pro (2 Máq. · Win/Mac/VPS)',
+        infinite_max: 'Infinite Zone Max (5 Máq.)',
+        infinite_claude: 'Infinite Zone Pro com Claude (3 Máq.)',
+        infinite: 'Infinite Zone Windows (1 PC)',
+        infinite_pro: 'Infinite Zone Pro (2 Máq. · Win/Mac/VPS)',
         superbad: 'BadClaudio SuperBad',
         founder: 'BadClaude Fundador',
+        white_label: 'White Label Empresarial',
         mid: 'BadClaude Studio',
         basic: 'BadClaude Básico',
         beta: 'BadClaudio Beta',
       };
       const PLAN_LABELS_BY_TIER = {
-        'infinite-max': 'OpenInfinite Max (5 Máq.)',
-        'infinite-claude-max': 'OpenInfinite Max (5 Máq.)',
-        'infinite-claude': 'OpenInfinite Pro com Claude (3 Máq.)',
-        'infinite-basic': 'OpenInfinite Windows (1 PC)',
-        'infinite-pro': 'OpenInfinite Pro (2 Máq.)',
+        'infinite-max': 'Infinite Zone Max (5 Máq.)',
+        'infinite-claude-max': 'Infinite Zone Max (5 Máq.)',
+        'infinite-claude': 'Infinite Zone Pro com Claude (3 Máq.)',
+        'infinite-basic': 'Infinite Zone Windows (1 PC)',
+        'infinite-pro': 'Infinite Zone Pro (2 Máq.)',
         founder: 'BadClaude Fundador',
         'client-mid': 'BadClaude Studio / SuperBad',
         'client-basic': 'BadClaude Básico',
@@ -969,7 +971,7 @@
         keyInput.setAttribute('aria-invalid', 'false');
         if (!keyVal) {
           keyInput.setAttribute('aria-invalid', 'true');
-          renderLicenseMessage('is-error', 'Informe uma chave para validar', 'Cole sua chave do OpenInfinite ou InfiniteClaude.', false);
+          renderLicenseMessage('is-error', 'Informe uma chave para validar', 'Cole sua chave da Infinite Zone ou InfiniteClaude.', false);
           keyInput.focus();
           return;
         }
@@ -993,8 +995,8 @@
           if (keyInput.value.trim() !== keyVal) return;
           if (res.ok && d.ok && d.includesOpenInfinite !== false) {
             const msgTitle = d.includesInfiniteClaude
-              ? 'Chave Ativa — OpenInfinite com Claude liberado!'
-              : 'Chave Ativa — OpenInfinite Liberado!';
+              ? 'Chave Ativa — Infinite Zone com Claude liberado!'
+              : 'Chave Ativa — Infinite Zone Liberado!';
             renderLicenseMessage(
               'is-success',
               msgTitle,
@@ -1004,7 +1006,7 @@
           } else if (res.ok && d.ok && d.includesOpenInfinite === false) {
             renderLicenseMessage(
               'is-warn',
-              'Plano sem acesso ao OpenInfinite',
+              'Plano sem acesso à Infinite Zone',
               'Assine um plano OpenInfinite ao lado para ativar sua máquina.',
               false
             );

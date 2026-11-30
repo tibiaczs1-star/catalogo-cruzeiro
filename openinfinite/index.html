@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Infinite Zone · OpenInfinite</title>
-  <meta name="description" content="Conheça a edição unificada do OpenInfinite em desenvolvimento e consulte seus pedidos e licenças anteriores.">
+  <title>Infinite Zone · Aplicativo de IA</title>
+  <meta name="description" content="Conheça a edição unificada da Infinite Zone em desenvolvimento e consulte seus pedidos e licenças anteriores.">
   <style>
     :root {
       --bg: #070709;
@@ -1446,6 +1446,7 @@
     .btn:focus-visible,input:focus-visible,select:focus-visible {outline:3px solid #f7dba7;outline-offset:3px}
     @media(max-width:600px){.hero-stage{border-radius:14px}.hero-ctas .btn{min-height:44px}}
   </style>
+  <link rel="stylesheet" href="/polish.css" />
 </head>
 <body>
   <!-- VARIACOES OFICIAIS DA LOGO INFINITE ZONE (POR PRODUTO E SISTEMA OPERACIONAL) -->
@@ -1537,7 +1538,7 @@
         <svg class="brand-mark" viewBox="0 0 120 120" aria-hidden="true"><use href="#izHoodMark" /></svg>
         <span class="brand-lockup">
           <span class="brand-wordmark">INFINITE ZONE</span>
-          <span class="brand-lab">OPENINFINITE</span>
+          <span class="brand-lab">INFINITE ZONE</span>
         </span>
       </a>
       <nav class="nav-links" aria-label="Navegação principal">
@@ -1557,13 +1558,13 @@
     <section class="hero" id="conteudo">
       <div class="hero-brand-pill">
         <svg width="20" height="20" viewBox="0 0 120 120" aria-hidden="true"><use href="#izHoodMark" /></svg>
-        <span>INFINITE ZONE · OPENINFINITE</span>
+        <span>INFINITE ZONE</span>
       </div>
 
-      <h1>OpenInfinite.<br /><span>Um aplicativo para suas ferramentas de IA.</span></h1>
+      <h1>Infinite Zone.<br /><span>Um aplicativo para suas ferramentas de IA.</span></h1>
 
       <p class="hero-sub">
-        A <strong>Infinite Zone</strong> está reunindo OpenInfinite e InfiniteCode em uma edição unificada. Os instaladores estão em validação. Clientes das edições anteriores já podem consultar pedidos e chaves.
+        A <strong>Infinite Zone</strong> reúne as edições anteriores em uma experiência unificada. Os instaladores estão em validação. Clientes das edições anteriores já podem consultar pedidos e chaves.
       </p>
 
       <div class="hero-ctas">
@@ -1664,7 +1665,7 @@
                             <span id="winHudLabel">Win 10/11 · InfiniteClaude</span>
                           </div>
                           <button type="button" class="slot-screen-btn" data-slot-device="windows" aria-label="PC Monitor Windows — focar ou ampliar interface">
-                            <img id="winSlotImg" src="/openinfinite/assets/hero_win_openinfinite.png" alt="Arquivo · OpenInfinite no Windows" />
+                            <img id="winSlotImg" src="/openinfinite/assets/hero_win_openinfinite.png" alt="Arquivo · Infinite Zone no Windows" />
                           </button>
                           <div class="hw-chin-bar" aria-hidden="true"><span class="hw-chin-logo">INFINITE STUDIO</span></div>
                           <span class="hw-monitor-chin-led" aria-hidden="true"></span>
@@ -1754,7 +1755,7 @@
             <span id="featDesc" style="display:block;">Captura de uma edição anterior. A interface unificada está em desenvolvimento.</span>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button type="button" class="btn sm ghost" id="toggleAppBtn" style="display:none;">Ver OpenInfinite</button>
+            <button type="button" class="btn sm ghost" id="toggleAppBtn" style="display:none;">Ver Infinite Zone</button>
             <button type="button" class="btn sm" id="captionZoomBtn">Ampliar Tela</button>
           </div>
         </div>
@@ -1762,9 +1763,9 @@
     </section>
 
     <section id="produtos">
-      <div class="sec-head"><div><span class="sec-kicker">Aplicativo</span><h2>O que muda no OpenInfinite</h2></div></div>
+      <div class="sec-head"><div><span class="sec-kicker">Aplicativo</span><h2>O que muda na Infinite Zone</h2></div></div>
       <div class="dual-grid">
-        <article class="card product-card"><h3>Ferramentas de terminal</h3><p>Na edição unificada, o InfiniteCode cuidará do Claude Code CLI. As demais ferramentas de terminal compatíveis usarão a integração OpenInfinite.</p></article>
+        <article class="card product-card"><h3>Ferramentas de terminal</h3><p>Na edição unificada, o InfiniteCode cuidará do Claude Code CLI. As demais ferramentas de terminal compatíveis usarão a integração Infinite Zone.</p></article>
         <article class="card product-card"><h3>Claude no desktop</h3><p>Para usar o Claude Code no aplicativo Claude Desktop, a edição unificada terá o InfiniteClaude. A configuração do Desktop será independente da configuração do terminal.</p></article>
       </div>
     </section>
@@ -1825,7 +1826,7 @@
           img: '/openinfinite/assets/hero_win_infiniteclaude.png',
           altImg: '/openinfinite/assets/hero_win_openinfinite.png',
           title: 'Arquivo · InfiniteClaude no Windows',
-          altTitle: 'Arquivo · OpenInfinite no Windows',
+          altTitle: 'Arquivo · Infinite Zone no Windows',
           desc: 'Captura de uma edição anterior. A interface unificada está em desenvolvimento.',
           altDesc: 'Captura de uma edição anterior. A interface unificada está em desenvolvimento.',
           hasVariant: true,
@@ -2014,13 +2015,13 @@
           winSlotImg.alt = useAltWinApp ? DEVICES.windows.altTitle : DEVICES.windows.title;
         }
         if (winHudLabel) {
-          winHudLabel.textContent = useAltWinApp ? 'Win 10/11 · OpenInfinite' : 'Win 10/11 · InfiniteClaude';
+          winHudLabel.textContent = useAltWinApp ? 'Win 10/11 · Infinite Zone' : 'Win 10/11 · InfiniteClaude';
         }
 
         const toggleBtn = $('toggleAppBtn');
         if (d.hasVariant) {
           toggleBtn.style.display = 'inline-flex';
-          toggleBtn.textContent = useAltWinApp ? 'Ver edição anterior' : 'Ver OpenInfinite';
+          toggleBtn.textContent = useAltWinApp ? 'Ver edição anterior' : 'Ver Infinite Zone';
         } else {
           toggleBtn.style.display = 'none';
         }

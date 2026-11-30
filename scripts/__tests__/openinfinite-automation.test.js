@@ -169,7 +169,7 @@ test("Google session checkout, receipt magic-byte & duplicate analysis, WhatsApp
   assert.equal(unauthOrder.status, 401);
   assert.equal(unauthOrder.data.code, "GOOGLE_AUTH_REQUIRED");
 
-  // Authenticated Google user creates order for infinite_pro (R$ 159,00)
+  // Authenticated Google user creates order for infinite_pro (R$ 399,00)
   const googleHeaders = {
     "x-test-google-sub": "google-uid-alice-001",
     "x-test-google-email": "alice.dev@gmail.com",
@@ -205,7 +205,7 @@ test("Google session checkout, receipt magic-byte & duplicate analysis, WhatsApp
   // Submit valid >256KB PNG receipt with BACEN E2E ID -> MUST analyze, alert WhatsApp, and NEVER auto-approve!
   const realPng512KB = Buffer.concat([
     Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]),
-    Buffer.from("Comprovante PIX R$ 159,00 Raiane Leoncio "),
+    Buffer.from("Comprovante PIX R$ 399,00 Raiane Leoncio "),
     Buffer.alloc(512 * 1024, 0x42),
   ]);
   const validE2e = "E18236120202611251430ABCDEF12345"; // 32 chars (E + 31)
@@ -230,7 +230,7 @@ test("Google session checkout, receipt magic-byte & duplicate analysis, WhatsApp
   assert.equal(recRes.data.receipt_analysis.magic_valid, true);
   assert.equal(recRes.data.receipt_analysis.is_duplicate, false);
   assert.equal(recRes.data.receipt_analysis.e2e_format_ok, true);
-  assert.equal(recRes.data.receipt_analysis.amount_hint, "R$ 159,00");
+  assert.equal(recRes.data.receipt_analysis.amount_hint, "R$ 399,00");
   assert.equal(recRes.data.receipt_analysis.receiver_hint, "Raiane Leoncio");
   assert.equal(recRes.data.owner_whatsapp_alert.attempted, true);
   assert.equal(recRes.data.owner_whatsapp_alert.sent, true);
@@ -252,7 +252,7 @@ test("Google session checkout, receipt magic-byte & duplicate analysis, WhatsApp
   const whRes = await reqJson("/api/superbad/webhooks/pix", {
     method: "POST",
     headers: { "x-pix-webhook-secret": "pix-wh-secret-test-9988776655" },
-    body: JSON.stringify({ e2e_id: validE2e, amount_centavos: 15900 }),
+    body: JSON.stringify({ e2e_id: validE2e, amount_centavos: 39900 }),
   });
   assert.equal(whRes.status, 200);
   assert.equal(whRes.data.webhook_verified, true);
@@ -420,7 +420,8 @@ test("public-stats aggregates live heartbeats, computes savings accurately, and 
   assert.equal(stats.headers.get("access-control-allow-origin"), "*");
   assert.equal(stats.data.totals.total_tokens_processed, 110_000_000);
   assert.equal(stats.data.totals.cache_tokens, 43_500_000);
-  assert.equal(stats.data.totals.saved_brl_total, 4893);
+  // Recalculado com a tabela reajustada (+10% +35%): plano founder R$ 1499 reduz a economia projetada.
+  assert.equal(stats.data.totals.saved_brl_total, 3844);
 
   const raw = stats.rawText;
   assert.doesNotMatch(raw, /OI6-|IC6-|BC5-|LIC-/i);
@@ -460,7 +461,7 @@ test("IC6-PRO (infinite_claude) supports PIX order, key-pool stocking, owner del
   assert.equal(poolRes.status, 200);
   assert.equal(poolRes.data.counts.infinite_claude, 1);
 
-  // Create PIX order for infinite_claude (R$ 199,00) + deliver IC6-PRO key
+  // Create PIX order for infinite_claude (R$ 599,00) + deliver IC6-PRO key
   const createRes = await reqJson("/api/superbad/orders", {
     method: "POST",
     headers: {
@@ -471,8 +472,8 @@ test("IC6-PRO (infinite_claude) supports PIX order, key-pool stocking, owner del
     body: JSON.stringify({ requested_edition: "infinite_claude" }),
   });
   assert.equal(createRes.status, 201);
-  assert.equal(createRes.data.order.amount_centavos, 19900);
-  assert.equal(createRes.data.order.amount_display, "R$ 199,00");
+  assert.equal(createRes.data.order.amount_centavos, 59900);
+  assert.equal(createRes.data.order.amount_display, "R$ 599,00");
   const { order_id: orderId, order_secret: orderSecret } = createRes.data.order;
 
   const deliverPath = `/api/superbad/admin/orders/${orderId}/deliver-key`;
@@ -508,7 +509,7 @@ test("IC6-PRO (infinite_claude) supports PIX order, key-pool stocking, owner del
   assert.equal(rawDisk.includes(icKeyDeliver), false);
 });
 
-test("IC6-MAX (infinite_max) supports PIX order (R$ 249), key-pool stocking, owner deliver-key email and Ed25519 verification", async (t) => {
+test("IC6-MAX (infinite_max) supports PIX order (R$ 799), key-pool stocking, owner deliver-key email and Ed25519 verification", async (t) => {
   const { dataDir, signer, reqJson, sentEmails } = await startAutomationFixture(t);
 
   const maxKeyPool1 = signer.mintLicenseKey("IC6-MAX", "infinite-max", "infinite_max", "IC6-MAX Pool #1");
@@ -546,8 +547,8 @@ test("IC6-MAX (infinite_max) supports PIX order (R$ 249), key-pool stocking, own
     body: JSON.stringify({ requested_edition: "infinite_max" }),
   });
   assert.equal(createRes.status, 201);
-  assert.equal(createRes.data.order.amount_centavos, 24900);
-  assert.equal(createRes.data.order.amount_display, "R$ 249,00");
+  assert.equal(createRes.data.order.amount_centavos, 79900);
+  assert.equal(createRes.data.order.amount_display, "R$ 799,00");
   const { order_id: orderId, order_secret: orderSecret } = createRes.data.order;
 
   const deliverPath = `/api/superbad/admin/orders/${orderId}/deliver-key`;

@@ -22258,6 +22258,7 @@ async function handleStatic(req, res, pathname, requestUrl) {
       if (
         (req.method === "GET" || req.method === "HEAD") &&
         (pathname === "/install-openinfinite.sh" ||
+          pathname === "/install-infinite-zone.sh" ||
           pathname === "/install-infiniteclaude.sh" ||
           pathname === "/install-badclaude-mac.sh" ||
           pathname === "/install-mac.sh" ||
@@ -22268,6 +22269,15 @@ async function handleStatic(req, res, pathname, requestUrl) {
 
       const oiQueryIdx = String(req.url || "").indexOf("?");
       const oiQuerySuffix = oiQueryIdx >= 0 ? String(req.url).slice(oiQueryIdx) : "";
+      // Alias de marca: a nova rota aponta para a canônica, sem quebrar links antigos.
+      if (pathname === "/infinite-zone" || pathname === "/infinite-zone/") {
+        res.writeHead(302, { Location: `/openinfinite/${oiQuerySuffix}`, "Cache-Control": "no-store" });
+        return res.end();
+      }
+      if (pathname === "/infinite-zone/checkout" || pathname === "/infinite-zone/checkout/") {
+        res.writeHead(302, { Location: `/openinfinite/checkout/${oiQuerySuffix}`, "Cache-Control": "no-store" });
+        return res.end();
+      }
       if (pathname === "/openinfinite") {
         res.writeHead(302, {
           Location: `/openinfinite/${oiQuerySuffix}`,

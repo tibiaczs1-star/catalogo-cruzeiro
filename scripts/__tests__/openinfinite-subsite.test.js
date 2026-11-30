@@ -148,9 +148,9 @@ test("OpenInfinite announces pending unified installers and directs existing cus
   assert.match(apiJs, /includesOpenInfinite/);
   assert.match(apiJs, /includesInfiniteClaude/);
   assert.match(apiJs, /infinite_claude/);
-  assert.match(apiJs, /R\$ 99,00/);
-  assert.match(apiJs, /R\$ 159,00/);
-  assert.match(apiJs, /R\$ 199,00/);
+  assert.match(apiJs, /R\$ 249,00/);
+  assert.match(apiJs, /R\$ 399,00/);
+  assert.match(apiJs, /R\$ 599,00/);
 });
 
 test("OpenInfinite customer area restores previous orders and validates keys without offering new payments", () => {
@@ -220,7 +220,7 @@ test("OpenInfinite customer area restores previous orders and validates keys wit
   }
 });
 
-test("OpenInfinite PIX checkout (infinite R$99 / infinite_pro R$159) and license verification contracts work end-to-end", async (t) => {
+test("OpenInfinite PIX checkout (infinite R$249 / infinite_pro R$399) and license verification contracts work end-to-end", async (t) => {
   const tmpDir = await fsp.mkdtemp(path.join(os.tmpdir(), "openinfinite-api-test-"));
   const dataDir = path.join(tmpDir, "data");
   const releasesDir = path.join(tmpDir, "releases");
@@ -265,7 +265,7 @@ test("OpenInfinite PIX checkout (infinite R$99 / infinite_pro R$159) and license
   t.after(() => new Promise((resolve) => srv.close(resolve)));
   const baseUrl = `http://127.0.0.1:${srv.address().port}`;
 
-  // 1) Order Windows R$ 99,00 (infinite)
+  // 1) Order Windows R$ 249,00 (infinite)
   const resWin = await fetch(`${baseUrl}/api/superbad/orders`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -279,12 +279,12 @@ test("OpenInfinite PIX checkout (infinite R$99 / infinite_pro R$159) and license
   assert.equal(resWin.status, 201);
   const bodyWin = await resWin.json();
   assert.equal(bodyWin.ok, true);
-  assert.equal(bodyWin.order.amount_centavos, 9900);
-  assert.equal(bodyWin.order.amount_display, "R$ 99,00");
+  assert.equal(bodyWin.order.amount_centavos, 24900);
+  assert.equal(bodyWin.order.amount_display, "R$ 249,00");
   assert.match(bodyWin.order.pix.brcode, /^000201/);
   assert.match(bodyWin.order.pix.qr_data_url, /^data:image\/png;base64,/);
 
-  // 2) Order macOS & Multi R$ 159,00 (infinite_pro)
+  // 2) Order macOS & Multi R$ 399,00 (infinite_pro)
   const resMac = await fetch(`${baseUrl}/api/superbad/orders`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -298,10 +298,10 @@ test("OpenInfinite PIX checkout (infinite R$99 / infinite_pro R$159) and license
   assert.equal(resMac.status, 201);
   const bodyMac = await resMac.json();
   assert.equal(bodyMac.ok, true);
-  assert.equal(bodyMac.order.amount_centavos, 15900);
-  assert.equal(bodyMac.order.amount_display, "R$ 159,00");
+  assert.equal(bodyMac.order.amount_centavos, 39900);
+  assert.equal(bodyMac.order.amount_display, "R$ 399,00");
 
-  // 2b) Order InfiniteClaude v6.2 Multi-OS + Claude Code R$ 199,00 (infinite_claude / IC6-PRO)
+  // 2b) Order InfiniteClaude v6.2 Multi-OS + Claude Code R$ 599,00 (infinite_claude / IC6-PRO)
   const resClaude = await fetch(`${baseUrl}/api/superbad/orders`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -315,11 +315,11 @@ test("OpenInfinite PIX checkout (infinite R$99 / infinite_pro R$159) and license
   assert.equal(resClaude.status, 201);
   const bodyClaude = await resClaude.json();
   assert.equal(bodyClaude.ok, true);
-  assert.equal(bodyClaude.order.amount_centavos, 19900);
-  assert.equal(bodyClaude.order.amount_display, "R$ 199,00");
+  assert.equal(bodyClaude.order.amount_centavos, 59900);
+  assert.equal(bodyClaude.order.amount_display, "R$ 599,00");
   assert.equal(bodyClaude.order.requested_edition, "infinite_claude");
 
-  // 2c) Order InfiniteClaude v6.2 Max Multi-CLI Total R$ 249,00 (infinite_max / IC6-MAX)
+  // 2c) Order InfiniteClaude v6.2 Max Multi-CLI Total R$ 799,00 (infinite_max / IC6-MAX)
   const resMax = await fetch(`${baseUrl}/api/superbad/orders`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -333,8 +333,8 @@ test("OpenInfinite PIX checkout (infinite R$99 / infinite_pro R$159) and license
   assert.equal(resMax.status, 201);
   const bodyMax = await resMax.json();
   assert.equal(bodyMax.ok, true);
-  assert.equal(bodyMax.order.amount_centavos, 24900);
-  assert.equal(bodyMax.order.amount_display, "R$ 249,00");
+  assert.equal(bodyMax.order.amount_centavos, 79900);
+  assert.equal(bodyMax.order.amount_display, "R$ 799,00");
   assert.equal(bodyMax.order.requested_edition, "infinite_max");
 
   // 3) Receipt upload transitions order to receipt_submitted without auto-unlocking license_key
