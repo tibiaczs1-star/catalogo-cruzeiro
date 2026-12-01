@@ -485,14 +485,23 @@ html body.v8-merge-ready .page .hero-grid #leadStory.v8-live-hero {
   min-height: 0 !important;
   align-self: stretch !important;
 }
-html body.v8-merge-ready .page .hero-grid #leadStory .lead-image {
+html body.v8-merge-ready .page .hero-grid #leadStory .lead-image,
+html body.v8-merge-ready .page .hero-grid #leadStory .v8-hero-media {
+  order: -1 !important;
   width: 100% !important;
   height: 390px !important;
   min-height: 320px !important;
   max-height: 410px !important;
   flex: 0 0 auto !important;
+  padding: 0 !important;
+  border: 0 !important;
 }
-html body.v8-merge-ready .page .hero-grid #leadStory .lead-copy {
+html body.v8-merge-ready .page .hero-grid #leadStory .v8-hero-media-frame {
+  width: 100% !important;
+  height: 100% !important;
+}
+html body.v8-merge-ready .page .hero-grid #leadStory .lead-copy,
+html body.v8-merge-ready .page .hero-grid #leadStory .v8-hero-copy {
   width: 100% !important;
   flex: 1 1 auto !important;
   display: flex !important;
@@ -502,14 +511,16 @@ html body.v8-merge-ready .page .hero-grid #leadStory .lead-copy {
   border-top: 1px solid #ece6d9 !important;
   padding: 20px 24px 22px !important;
 }
-html body.v8-merge-ready .page .hero-grid #leadStory .lead-copy h1 {
+html body.v8-merge-ready .page .hero-grid #leadStory .lead-copy h1,
+html body.v8-merge-ready .page .hero-grid #leadStory .v8-hero-copy h1 {
   font-size: clamp(23px, 2.2vw, 31px) !important;
   line-height: 1.15 !important;
   margin: 8px 0 10px !important;
   -webkit-line-clamp: unset !important;
   overflow: visible !important;
 }
-html body.v8-merge-ready .page .hero-grid #leadStory .lead-copy p {
+html body.v8-merge-ready .page .hero-grid #leadStory .lead-copy p,
+html body.v8-merge-ready .page .hero-grid #leadStory .v8-hero-copy p {
   font-size: 15.5px !important;
   line-height: 1.5 !important;
   margin: 0 0 14px !important;

@@ -429,7 +429,7 @@
     const src = imgFor(story);
     if (!src) return missingStoryVisualMarkup(story);
     const priority = loading === "eager" ? "high" : "low";
-    return `<img src="${esc(src)}" alt="${esc(story?.title || "Notícia CZS")}" loading="${esc(loading)}" decoding="async" fetchpriority="${priority}" onerror="(()=>{const hero=this.closest('.v8-live-hero'); if(hero){hero.classList.add('v8-live-hero-text-only'); this.closest('.v8-hero-media')?.remove(); return;} const rail=this.closest('.v8-rail-story'); if(rail){rail.classList.add('v8-rail-story-text-only'); this.remove(); return;} const card=this.closest('.news-card,.v8-continuous-card,.v8-opportunity-card,.v8-archive-card'); if(card){card.remove();} else {this.remove();}})()">`;
+    return `<img src="${esc(src)}" alt="${esc(story?.title || "Notícia CZS")}" loading="${esc(loading)}" decoding="async" referrerpolicy="no-referrer" fetchpriority="${priority}" onerror="(()=>{const hero=this.closest('.v8-live-hero'); if(hero){hero.classList.add('v8-live-hero-text-only'); this.closest('.v8-hero-media')?.remove(); return;} const rail=this.closest('.v8-rail-story'); if(rail){rail.classList.add('v8-rail-story-text-only'); this.remove(); return;} const card=this.closest('.news-card,.v8-continuous-card,.v8-opportunity-card,.v8-archive-card'); if(card){card.remove();} else {this.remove();}})()">`;
   }
 
   const PROCUREMENT_PATTERN = /\b(licita[cç][aã]o|preg[aã]o|edital|chamada p[úu]blica|concorr[êe]ncia|tomada de pre[cç]os|dispensa|inexigibilidade|cotação|cotacao|credenciamento|registro de pre[cç]o|CP\s*N[º°]?\s*\d+)/i;
@@ -993,18 +993,31 @@
       .filter((story) => isFreshEditorialStory(story, 10) || isLevitaLeadStory(story));
     const currentWindow = eligible.filter((story) => isFreshEditorialStory(story, 3));
     const pool = currentWindow.length >= 6 ? currentWindow : eligible;
-    const ranked = pool
+    const curatedTop = pool
+      .filter((story) => Number(story?.editorialPriority || story?.priority || 0) >= 890 && hasTrustedStoryMedia(story))
+      .sort((a, b) => Number(b?.editorialPriority || b?.priority || 0) - Number(a?.editorialPriority || a?.priority || 0));
+    const withMediaPool = pool.filter((story) => hasTrustedStoryMedia(story));
+    const fallbackPool = withMediaPool.length >= 5 ? withMediaPool : pool;
+    const ranked = fallbackPool
       .slice()
-      .sort((a, b) => heroScore(b) - heroScore(a) || storyTimestamp(b) - storyTimestamp(a))
-      .slice(0, 8);
-  const videoCandidate = allStories
-    .slice()
-    .filter((story) => isFreshEditorialStory(story, 3) && storyVideoUrl(story))
-    .sort((a, b) => storyPriorityScore(b) - storyPriorityScore(a) || storyTimestamp(b) - storyTimestamp(a))[0];
-    if (videoCandidate && !ranked.some((story) => story.slug === videoCandidate.slug)) {
-      ranked.splice(Math.min(2, ranked.length), 0, videoCandidate);
+      .sort((a, b) => heroScore(b) - heroScore(a) || storyTimestamp(b) - storyTimestamp(a));
+    const mergedHero = [];
+    const seenHero = new Set();
+    for (const item of [...curatedTop, ...ranked]) {
+      const key = String(item?.slug || item?.id || item?.title || "");
+      if (!key || seenHero.has(key)) continue;
+      seenHero.add(key);
+      mergedHero.push(item);
+      if (mergedHero.length >= 8) break;
     }
-    return ranked.slice(0, 8);
+    const videoCandidate = allStories
+      .slice()
+      .filter((story) => isFreshEditorialStory(story, 3) && storyVideoUrl(story))
+      .sort((a, b) => storyPriorityScore(b) - storyPriorityScore(a) || storyTimestamp(b) - storyTimestamp(a))[0];
+    if (videoCandidate && !mergedHero.some((story) => story.slug === videoCandidate.slug)) {
+      mergedHero.splice(Math.min(2, mergedHero.length), 0, videoCandidate);
+    }
+    return mergedHero.slice(0, 8);
   })();
 
   const opportunityStories = allStories
@@ -2237,8 +2250,8 @@
         newsroomLevel: Number(article.level || 0)
       }));
       converted.forEach((story) => { if (!bySlug.has(story.slug)) { bySlug.set(story.slug, story); allStories.unshift(story); } });
-      const headlines = converted.filter((story) => story.newsroomLevel >= 2);
-      const highlights = converted.filter((story) => story.newsroomLevel === 1);
+      const headlines = converted.filter((story) => story.newsroomLevel >= 2 && hasTrustedStoryMedia(story) && isFreshEditorialStory(story, 7));
+      const highlights = converted.filter((story) => story.newsroomLevel === 1 && hasTrustedStoryMedia(story) && isFreshEditorialStory(story, 7));
       const featured = [...headlines, ...highlights];
       if (featured.length) {
         if (headlines.length) heroStories.unshift(...headlines, ...highlights);
@@ -2314,7 +2327,7 @@
     if (!videoSrc) {
       const imageSrc = imgFor(story);
       if (!imageSrc) return "";
-      return `<img src="${esc(imageSrc)}" alt="${esc(story.title)}" loading="lazy" decoding="async" fetchpriority="low" onerror="this.closest('.v8-rail-story')?.classList.add('v8-rail-story-text-only'); this.remove();">`;
+      return `<img src="${esc(imageSrc)}" alt="${esc(story.title)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" fetchpriority="low" onerror="this.closest('.v8-rail-story')?.classList.add('v8-rail-story-text-only'); this.remove();">`;
     }
     const poster = videoPosterFor(story, videoSrc);
     return poster ? `<img src="${esc(poster)}" alt="${esc(story.title)}" loading="lazy" decoding="async" fetchpriority="low" data-v8-video-poster-src="${esc(videoSrc)}" data-v8-video-fallback="${esc(imgFor(story))}">` : `<video muted playsinline preload="metadata" aria-label="${esc(story.title)}"><source src="${esc(videoSrc)}" type="${esc(videoTypeFor(videoSrc))}"></video>`;
