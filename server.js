@@ -18544,11 +18544,22 @@ async function handleApi(req, res, pathname, searchParams) {
 
     const findArticleBySlug = (slugToFind, list) => {
       if (!slugToFind) return list[0] || null;
-      return (
-        list.find((item) => item.slug === slugToFind || item.id === slugToFind) ||
-        list.find((item) => String(item.slug || "").toLowerCase() === slugToFind.toLowerCase()) ||
-        null
-      );
+      const lower = slugToFind.toLowerCase();
+      const match = (arr) =>
+        arr.find((item) => item.slug === slugToFind || item.id === slugToFind) ||
+        arr.find((item) => String(item.slug || "").toLowerCase() === lower) ||
+        null;
+      const found = match(list);
+      if (found) return found;
+      const rawPool = getRawNewsItems().map(normalizeArticleRecord).map(decorateNewsItem);
+      const fromRaw = match(rawPool);
+      if (fromRaw) return fromRaw;
+      const rootArchive = readJson(path.join(ROOT_DIR, "data", "news-archive.json"), null);
+      const rootItems = Array.isArray(rootArchive) ? rootArchive : (Array.isArray(rootArchive?.items) ? rootArchive.items : []);
+      if (rootItems.length) {
+        return match(rootItems.map(normalizeArticleRecord).map(decorateNewsItem));
+      }
+      return null;
     };
 
     if (req.method === "GET" && action === "illustration.svg") {

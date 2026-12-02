@@ -411,7 +411,7 @@
       "    </div>",
       "  </div>",
       '  <figure class="czs-nyt-figure">',
-      '    <img src="' +
+      '    <img referrerpolicy="no-referrer" src="' +
         esc(imgUrl) +
         '" alt="' +
         esc(article.title || "Ilustração da matéria") +
@@ -679,9 +679,43 @@
     }
   }
 
+  function findLocalStoryBySlug(slug) {
+    if (!slug) return null;
+    var target = String(slug).toLowerCase();
+    var pools = [
+      Array.isArray(window.NEWS_DATA) ? window.NEWS_DATA : [],
+      Array.isArray(window.CZS_HOME_CURRENT_NEWS) ? window.CZS_HOME_CURRENT_NEWS : [],
+      Array.isArray(window.CZS_FALLBACK_FEATURES) ? window.CZS_FALLBACK_FEATURES : []
+    ];
+    for (var i = 0; i < pools.length; i++) {
+      var list = pools[i];
+      for (var j = 0; j < list.length; j++) {
+        var item = list[j];
+        if (!item) continue;
+        if (String(item.slug || "").toLowerCase() === target || String(item.id || "").toLowerCase() === target) {
+          return item;
+        }
+      }
+    }
+    try {
+      var snapEl = document.getElementById("newsData");
+      if (snapEl && snapEl.textContent) {
+        var snap = JSON.parse(snapEl.textContent);
+        var items = Array.isArray(snap.items) ? snap.items : [];
+        for (var k = 0; k < items.length; k++) {
+          if (String(items[k]?.slug || "").toLowerCase() === target) return items[k];
+        }
+      }
+    } catch (_e) {}
+    return null;
+  }
+
   async function openCzsDossierModal(slug, fallbackStory) {
     if (!slug && fallbackStory && fallbackStory.slug) slug = fallbackStory.slug;
     if (!slug) return;
+    if (!fallbackStory || !fallbackStory.title) {
+      fallbackStory = findLocalStoryBySlug(slug) || fallbackStory;
+    }
     currentSlug = slug;
     markSlugAsRead(slug);
 
@@ -703,20 +737,25 @@
     } catch (_e) {}
 
     if (fallbackStory && fallbackStory.title) {
+      var localBody = Array.isArray(fallbackStory.body) && fallbackStory.body.length
+        ? fallbackStory.body
+        : [fallbackStory.lede || fallbackStory.summary || fallbackStory.subtitle || ""].filter(Boolean);
       content.innerHTML = renderDossierMarkup({
         article: fallbackStory,
         dossier: {
           slug: slug,
           headline: fallbackStory.title,
-          nutGraph: fallbackStory.nutGraph || "Verificando fontes cruzadas e incoerências em tempo real…",
-          authorialBody: Array.isArray(fallbackStory.body) && fallbackStory.body.length
-            ? fallbackStory.body
-            : [fallbackStory.summary || fallbackStory.subtitle || "Carregando reportagem completa…"],
+          nutGraph: fallbackStory.analysis || fallbackStory.nutGraph || fallbackStory.lede || fallbackStory.summary || "",
+          authorialBody: localBody.length ? localBody : ["Reportagem em atualização."],
           imageUrl: fallbackStory.imageUrl || "/api/articles/" + encodeURIComponent(slug) + "/illustration.svg",
           factCheck: {
             label: fallbackStory.editorialBadge || "Fato Checado • Síntese Autoral CZS",
-            verifiedFacts: ["Consultando base de dados e fontes cruzadas do Catálogo CZS…"],
-            sourcesChecked: []
+            verifiedFacts: Array.isArray(fallbackStory.highlights) && fallbackStory.highlights.length
+              ? fallbackStory.highlights
+              : ["Fonte verificada: " + (fallbackStory.sourceName || "Redação CZS")],
+            sourcesChecked: fallbackStory.sourceUrl
+              ? [{ name: fallbackStory.sourceName || "Fonte original", url: fallbackStory.sourceUrl, role: "Fonte Primária" }]
+              : []
           },
           inconsistencies: fallbackStory.inconsistencies || []
         },
@@ -731,12 +770,22 @@
       if (res.ok) {
         var data = await res.json();
         if (data && data.ok) {
+          if (fallbackStory && Array.isArray(fallbackStory.body) && fallbackStory.body.length >= 3) {
+            var srvLen = Array.isArray(data.dossier?.authorialBody) ? data.dossier.authorialBody.length : 0;
+            if (srvLen < fallbackStory.body.length) {
+              data.dossier = data.dossier || {};
+              data.dossier.authorialBody = fallbackStory.body;
+            }
+          }
           content.innerHTML = renderDossierMarkup(data);
           bindDossierInteractions(content, slug, data.comments || []);
           return;
         }
       }
     } catch (_e) {}
+    if (!fallbackStory || !fallbackStory.title) {
+      content.innerHTML = '<div class="czs-dossier-loading"><p>Não foi possível localizar o texto completo desta matéria no arquivo.</p><p><button type="button" class="czs-dossier-back" data-czs-dossier-close>← Voltar ao jornal</button></p></div>';
+    }
   }
 
   window.openCzsDossierModal = openCzsDossierModal;

@@ -1935,6 +1935,25 @@
     if (media) media.innerHTML = storyVisualMarkup(story, "eager");
     $("#v8ReaderSource").href = story.sourceUrl || LIVE;
     $("#v8ReaderArticle").innerHTML = renderReaderArticle(story);
+    if ((!Array.isArray(story.body) || story.body.length < 2) && story.slug && /^https?:/i.test(location.protocol)) {
+      const targetSlug = story.slug;
+      fetch(`/api/articles/${encodeURIComponent(targetSlug)}/dossier`)
+        .then((res) => (res.ok ? res.json() : null))
+        .then((payload) => {
+          const readerNode = $("#v8Reader");
+          if (!payload?.ok || !readerNode || readerNode.dataset.slug !== targetSlug) return;
+          const fetchedBody =
+            (Array.isArray(payload.article?.body) && payload.article.body.length >= 2 && payload.article.body) ||
+            (Array.isArray(payload.dossier?.development) && payload.dossier.development.length >= 2 && payload.dossier.development) ||
+            (Array.isArray(payload.dossier?.body) && payload.dossier.body.length >= 2 && payload.dossier.body);
+          if (fetchedBody) {
+            story.body = fetchedBody;
+            const artEl = $("#v8ReaderArticle");
+            if (artEl) artEl.innerHTML = renderReaderArticle(story);
+          }
+        })
+        .catch(() => {});
+    }
     $("#v8ReaderBlocks").innerHTML = [
       ["O fato", story.title || "Matéria selecionada"],
       ["Impacto local", localImpact(story)],
