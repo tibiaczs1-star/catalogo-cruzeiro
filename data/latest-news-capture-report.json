@@ -1,9 +1,9 @@
 {
   "ok": true,
-  "startedAt": "2026-12-01T04:16:09.264Z",
-  "finishedAt": "2026-12-01T04:16:23.276Z",
-  "capturedItems": 776,
-  "capturedToday": 324,
+  "startedAt": "2026-12-02T08:08:29.713Z",
+  "finishedAt": "2026-12-02T08:08:44.411Z",
+  "capturedItems": 812,
+  "capturedToday": 302,
   "activeWindowItems": 500,
   "archiveItems": 2000,
   "reports": [
@@ -337,9 +337,10 @@
     },
     {
       "source": "jurua-informativo",
-      "ok": false,
-      "count": 0,
-      "error": "This operation was aborted"
+      "ok": true,
+      "count": 10,
+      "blocked": 0,
+      "mode": "rss"
     },
     {
       "source": "jurua-informativo-wp",
@@ -365,7 +366,7 @@
     {
       "source": "mpac",
       "ok": true,
-      "count": 3,
+      "count": 5,
       "blocked": 0,
       "mode": "official-home-headlines"
     },
@@ -470,7 +471,7 @@
     {
       "source": "prefeitura-porto-walter",
       "ok": true,
-      "count": 0,
+      "count": 2,
       "blocked": 0,
       "mode": "prefeitura-wix-home"
     },

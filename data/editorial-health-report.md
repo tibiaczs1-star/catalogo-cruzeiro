@@ -1,163 +1,163 @@
 # Saude editorial do Jornal
 
-Gerado em: 2026-12-01T04:21:27.652Z
+Gerado em: 2026-12-02T08:13:44.561Z
 Escopo: 360/2024 itens recentes.
 
 ## Resumo
-- Gates: P0 120, P1 239, P2 1
+- Gates: P0 120, P1 238, P2 2
 - Aprovacao humana exigida: 120
 - Decisoes humanas registradas: 0
 - Pendencias de fonte: 120
 - Pendencias visuais: 335
-- Titulos alternativos gerados: 239
-- Especiais seguros sugeridos: 48
+- Titulos alternativos gerados: 240
+- Especiais seguros sugeridos: 39
 
 ## Pendencias tecnicas ativas para IDE
-- P0 human-approval: Gari é atingida na testa com colher de pedreiro durante trabalho no Centro de Cruzeiro do Sul
+- P0 human-approval: Incêndio atinge cabine de caminhão boiadeiro em cidade do Acre
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Gari é atingida na testa com colher de pedreiro durante trabalho no Centro de Cruzeiro do Sul
+- P0 ide-fix: Incêndio atinge cabine de caminhão boiadeiro em cidade do Acre
   Motivo: Pendencia de fonte: p0-com-fonte-unica.
   Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Pix de R$ 125 mil e áudios sobre suposto esquema em licitações envolvem prefeito no Acre
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Pix de R$ 125 mil e áudios sobre suposto esquema em licitações envolvem prefeito no Acre
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: PM percorre estrada, rio e trilha por 7 horas e prende condenado por matar a esposa em Mâncio Lima
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: PM percorre estrada, rio e trilha por 7 horas e prende condenado por matar a esposa em Mâncio Lima
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: PRF prende na BR-307 em Cruzeiro do Sul homem investigado por homicídio qualificado, sequestro e roubo
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: PRF prende na BR-307 em Cruzeiro do Sul homem investigado por homicídio qualificado, sequestro e roubo
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Cruzeiro do Sul amanhece sob chuva e Inmet mantém alerta de temporais de até 50 mm no Vale do Juruá
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Cruzeiro do Sul amanhece sob chuva e Inmet mantém alerta de temporais de até 50 mm no Vale do Juruá
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Mulher é presa após tentar roubar loja no Centro de Cruzeiro do Sul; comparsa fugiu
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Mulher é presa após tentar roubar loja no Centro de Cruzeiro do Sul; comparsa fugiu
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Justiça do Acre mantém decisão e manda convocar 60 aprovados no concurso da Polícia Civil de 2017
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Justiça do Acre mantém decisão e manda convocar 60 aprovados no concurso da Polícia Civil de 2017
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Escola municipal coloca louvores evangélicos para tocar diariamente e caso vai parar no MPAC
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Escola municipal coloca louvores evangélicos para tocar diariamente e caso vai parar no MPAC
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 human-approval: Caso Elyne: MP dá parecer contrário à soltura de investigada por intermediar feminicídio
-  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
-  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Caso Elyne: MP dá parecer contrário à soltura de investigada por intermediar feminicídio
-  Motivo: Pendencia de fonte: p0-com-fonte-unica.
-  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 ide-fix: Caso Elyne: MP dá parecer contrário à soltura de investigada por intermediar feminicídio
+- P0 ide-fix: Incêndio atinge cabine de caminhão boiadeiro em cidade do Acre
   Motivo: Pendencia visual: p0-p1-sem-credito-visual.
   Comando: Codex IDE: conferir imageUrl/imageCredit/imageLabel da materia e rodar npm run editorial:health.
-- P0 human-approval: Justiça nega recursos em caso que vítima foi “crucificada” em Rio Branco
+- P0 human-approval: Pai se entrega à polícia após matar o próprio filho com tiro de espingarda
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Justiça nega recursos em caso que vítima foi “crucificada” em Rio Branco
+- P0 ide-fix: Pai se entrega à polícia após matar o próprio filho com tiro de espingarda
   Motivo: Pendencia de fonte: p0-com-fonte-unica.
   Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
-- P0 ide-fix: Justiça nega recursos em caso que vítima foi “crucificada” em Rio Branco
+- P0 ide-fix: Pai se entrega à polícia após matar o próprio filho com tiro de espingarda
   Motivo: Pendencia visual: p0-p1-sem-credito-visual.
   Comando: Codex IDE: conferir imageUrl/imageCredit/imageLabel da materia e rodar npm run editorial:health.
-- P0 human-approval: Banco é condenado após fazer empréstimo no nome de criança no Acre
+- P0 human-approval: MPAC participa do lançamento do selo “Protocolo Não é Não” em Rio Branco
   Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
   Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
-- P0 ide-fix: Banco é condenado após fazer empréstimo no nome de criança no Acre
+- P0 ide-fix: MPAC participa do lançamento do selo “Protocolo Não é Não” em Rio Branco
   Motivo: Pendencia de fonte: p0-com-fonte-unica.
   Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
+- P0 ide-fix: MPAC participa do lançamento do selo “Protocolo Não é Não” em Rio Branco
+  Motivo: Pendencia visual: p0-p1-sem-credito-visual.
+  Comando: Codex IDE: conferir imageUrl/imageCredit/imageLabel da materia e rodar npm run editorial:health.
+- P0 human-approval: Prefeitura de Cruzeiro do Sul exonera mais de 300 comissionados após notificação do TCE e exigirá certidão criminal
+  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
+  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
+- P0 ide-fix: Prefeitura de Cruzeiro do Sul exonera mais de 300 comissionados após notificação do TCE e exigirá certidão criminal
+  Motivo: Pendencia de fonte: p0-com-fonte-unica.
+  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
+- P0 human-approval: Pai se apresenta à polícia após matar filho de 15 anos com tiro de espingarda em Marechal Thaumaturgo
+  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
+  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
+- P0 ide-fix: Pai se apresenta à polícia após matar filho de 15 anos com tiro de espingarda em Marechal Thaumaturgo
+  Motivo: Pendencia de fonte: p0-com-fonte-unica.
+  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
+- P0 human-approval: Escolas estaduais de Cruzeiro do Sul cobram merenda e atraso de recursos e ameaçam paralisação
+  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
+  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
+- P0 ide-fix: Escolas estaduais de Cruzeiro do Sul cobram merenda e atraso de recursos e ameaçam paralisação
+  Motivo: Pendencia de fonte: p0-com-fonte-unica.
+  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
+- P0 human-approval: Gaeco e forças de segurança alinham aplicação da nova Lei Antifacção em Cruzeiro do Sul
+  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
+  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
+- P0 ide-fix: Gaeco e forças de segurança alinham aplicação da nova Lei Antifacção em Cruzeiro do Sul
+  Motivo: Pendencia de fonte: p0-com-fonte-unica.
+  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
+- P0 human-approval: “Cheguei a desmaiar”: gari agredida com colher de pedreiro em Cruzeiro do Sul cobra ronda e proteção
+  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
+  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
+- P0 ide-fix: “Cheguei a desmaiar”: gari agredida com colher de pedreiro em Cruzeiro do Sul cobra ronda e proteção
+  Motivo: Pendencia de fonte: p0-com-fonte-unica.
+  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
+- P0 human-approval: Carreta que saiu do Espírito Santo rumo ao Acre tomba na BR-364 com família e criança de 3 anos
+  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
+  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
+- P0 ide-fix: Carreta que saiu do Espírito Santo rumo ao Acre tomba na BR-364 com família e criança de 3 anos
+  Motivo: Pendencia de fonte: p0-com-fonte-unica.
+  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
+- P0 human-approval: Igarapé São Pedro volta a ter navegação após chuvas e alivia isolamento rural em Mâncio Lima
+  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
+  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
+- P0 ide-fix: Igarapé São Pedro volta a ter navegação após chuvas e alivia isolamento rural em Mâncio Lima
+  Motivo: Pendencia de fonte: p0-com-fonte-unica.
+  Comando: Codex IDE: conferir sourceUrl/sourceName/crossSources da materia e rodar npm run editorial:health.
+- P0 human-approval: Senac abre 145 vagas gratuitas em cursos de aperfeiçoamento para Cruzeiro do Sul e Rio Branco
+  Motivo: Cobertura sensivel: violencia, menor, policia, justica, saude publica ou crise.
+  Comando: Cheffe Call: aprovar, segurar ou pedir ajuste humano antes de destacar a materia.
 
 ## Titulos alternativos
-- Gari é atingida na testa com colher de pedreiro durante trabalho no Centro de Cruzeiro do Sul
-  - Gari é atingida na testa com colher de pedreiro durante trabalho no Centro de Cruzeiro do Sul: veja os pontos 
-  - O que se sabe sobre gari é atingida na testa com colher de pedreiro durante trabalho no Centro de Cruzeiro do 
-  - Juruá Online informa: Gari é atingida na testa com colher de pedreiro durante trabalho no Centro de Cruzeiro d
-- Terceirizados da limpeza escolar relatam até 2 meses sem salário e 5 meses sem vale-alimentação em Cruzeiro do Sul
-  - Terceirizados da limpeza escolar relatam até 2 meses sem salário e 5 meses sem vale-alimentação em Cruzeiro do
-  - Entenda terceirizados da limpeza escolar relatam até 2 meses sem salário e 5 meses sem vale-alimentação em Cru
-  - Juruá Online informa: Terceirizados da limpeza escolar relatam até 2 meses sem salário e 5 meses sem vale-alim
-- “Tem dias que a saudade é insuportável”: mãe de irmãos desaparecidos no Rio Juruá desabafa sobre o luto
-  - “Tem dias que a saudade é insuportável”: mãe de irmãos desaparecidos no Rio Juruá desabafa sobre o luto: veja 
-  - Entenda “Tem dias que a saudade é insuportável”: mãe de irmãos desaparecidos no Rio Juruá desabafa sobre o lut
-  - A Gazeta do Acre informa: “Tem dias que a saudade é insuportável”: mãe de irmãos desaparecidos no Rio Juruá de
-- Prefeitura de Cruzeiro do Sul passa a exigir Certidão Negativa Criminal para nomeações na gestão
-  - Prefeitura de Cruzeiro do Sul passa a exigir Certidão Negativa Criminal para nomeações na gestão: veja os pont
-  - Entenda prefeitura de Cruzeiro do Sul passa a exigir Certidão Negativa Criminal para nomeações na gestão
-  - Integração Net informa: Prefeitura de Cruzeiro do Sul passa a exigir Certidão Negativa Criminal para nomeações
-- Pix de R$ 125 mil e áudios sobre suposto esquema em licitações envolvem prefeito no Acre
-  - Pix de R$ 125 mil e áudios sobre suposto esquema em licitações envolvem prefeito no Acre: veja os pontos princ
-  - O que se sabe sobre pix de R$ 125 mil e áudios sobre suposto esquema em licitações envolvem prefeito no Acre
-  - Juruá em Tempo informa: Pix de R$ 125 mil e áudios sobre suposto esquema em licitações envolvem prefeito no Ac
-- PM percorre estrada, rio e trilha por 7 horas e prende condenado por matar a esposa em Mâncio Lima
-  - PM percorre estrada, rio e trilha por 7 horas e prende condenado por matar a esposa em Mâncio Lima: veja os po
-  - O que se sabe sobre pM percorre estrada, rio e trilha por 7 horas e prende condenado por matar a esposa em Mân
-  - O Alto Acre informa: PM percorre estrada, rio e trilha por 7 horas e prende condenado por matar a esposa em Mâ
-- PRF prende na BR-307 em Cruzeiro do Sul homem investigado por homicídio qualificado, sequestro e roubo
-  - PRF prende na BR-307 em Cruzeiro do Sul homem investigado por homicídio qualificado, sequestro e roubo: veja o
-  - O que se sabe sobre pRF prende na BR-307 em Cruzeiro do Sul homem investigado por homicídio qualificado, seque
-  - Acre Agora informa: PRF prende na BR-307 em Cruzeiro do Sul homem investigado por homicídio qualificado, seque
-- Cruzeiro do Sul amanhece sob chuva e Inmet mantém alerta de temporais de até 50 mm no Vale do Juruá
-  - Cruzeiro do Sul amanhece sob chuva e Inmet mantém alerta de temporais de até 50 mm no Vale do Juruá: veja os p
-  - O que se sabe sobre cruzeiro do Sul amanhece sob chuva e Inmet mantém alerta de temporais de até 50 mm no Vale
-  - Juruá Online informa: Cruzeiro do Sul amanhece sob chuva e Inmet mantém alerta de temporais de até 50 mm no Va
-- Mulher é presa após tentar roubar loja no Centro de Cruzeiro do Sul; comparsa fugiu
-  - Mulher é presa após tentar roubar loja no Centro de Cruzeiro do Sul; comparsa fugiu: veja os pontos principais
-  - O que se sabe sobre mulher é presa após tentar roubar loja no Centro de Cruzeiro do Sul; comparsa fugiu
-  - Acre Agora informa: Mulher é presa após tentar roubar loja no Centro de Cruzeiro do Sul; comparsa fugiu
-- Deracre conclui 14 pontes de madeira em ramais do Projeto Santa Luzia em Cruzeiro do Sul
-  - Deracre conclui 14 pontes de madeira em ramais do Projeto Santa Luzia em Cruzeiro do Sul: veja os pontos princ
-  - Entenda deracre conclui 14 pontes de madeira em ramais do Projeto Santa Luzia em Cruzeiro do Sul
-  - Batelão informa: Deracre conclui 14 pontes de madeira em ramais do Projeto Santa Luzia em Cruzeiro do Sul
-- Justiça do Acre mantém decisão e manda convocar 60 aprovados no concurso da Polícia Civil de 2017
-  - Justiça do Acre mantém decisão e manda convocar 60 aprovados no concurso da Polícia Civil de 2017: veja os pon
-  - O que se sabe sobre justiça do Acre mantém decisão e manda convocar 60 aprovados no concurso da Polícia Civil 
-  - g1 Acre informa: Justiça do Acre mantém decisão e manda convocar 60 aprovados no concurso da Polícia Civil de 
-- Escola municipal coloca louvores evangélicos para tocar diariamente e caso vai parar no MPAC
-  - Escola municipal coloca louvores evangélicos para tocar diariamente e caso vai parar no MPAC: veja os pontos p
-  - O que se sabe sobre escola municipal coloca louvores evangélicos para tocar diariamente e caso vai parar no MP
-  - Juruá em Tempo informa: Escola municipal coloca louvores evangélicos para tocar diariamente e caso vai parar n
+- CHP N°010/2026
+  - CHP N°010/2026: veja os pontos principais
+  - Entenda cHP N°010/2026
+  - Prefeitura de CZS informa: CHP N°010/2026
+- Incêndio atinge cabine de caminhão boiadeiro em cidade do Acre
+  - Incêndio atinge cabine de caminhão boiadeiro em cidade do Acre: veja os pontos principais
+  - O que se sabe sobre incêndio atinge cabine de caminhão boiadeiro em cidade do Acre
+  - Jurua Informativo WP informa: Incêndio atinge cabine de caminhão boiadeiro em cidade do Acre
+- Pai se entrega à polícia após matar o próprio filho com tiro de espingarda
+  - Pai se entrega à polícia após matar o próprio filho com tiro de espingarda: veja os pontos principais
+  - O que se sabe sobre pai se entrega à polícia após matar o próprio filho com tiro de espingarda
+  - Jurua Informativo WP informa: Pai se entrega à polícia após matar o próprio filho com tiro de espingarda
+- MPAC participa do lançamento do selo “Protocolo Não é Não” em Rio Branco
+  - MPAC participa do lançamento do selo “Protocolo Não é Não” em Rio Branco: veja os pontos principais
+  - O que se sabe sobre mPAC participa do lançamento do selo “Protocolo Não é Não” em Rio Branco
+  - Ministerio Publico do Acre informa: MPAC participa do lançamento do selo “Protocolo Não é Não” em Rio Branco
+- CP N°008/2026 - Aviso de Licitação
+  - CP N°008/2026 - Aviso de Licitação: veja os pontos principais
+  - Entenda cP N°008/2026 - Aviso de Licitação
+  - Prefeitura de Porto Walter informa: CP N°008/2026 - Aviso de Licitação
+- CP N°009/2026 - Aviso de Licitação
+  - CP N°009/2026 - Aviso de Licitação: veja os pontos principais
+  - Entenda cP N°009/2026 - Aviso de Licitação
+  - Prefeitura de Porto Walter informa: CP N°009/2026 - Aviso de Licitação
+- Mailza escolhe Thais Oliveira para comandar a Defensoria Pública do Acre
+  - Mailza escolhe Thais Oliveira para comandar a Defensoria Pública do Acre: veja os pontos principais
+  - Entenda mailza escolhe Thais Oliveira para comandar a Defensoria Pública do Acre
+  - ContilNet / Instagram informa: Mailza escolhe Thais Oliveira para comandar a Defensoria Pública do Acre
+- Empresário Roberto da Princesinha é homenageado pela Câmara de Rio Branco
+  - Empresário Roberto da Princesinha é homenageado pela Câmara de Rio Branco: veja os pontos principais
+  - Entenda empresário Roberto da Princesinha é homenageado pela Câmara de Rio Branco
+  - ContilNet / Instagram informa: Empresário Roberto da Princesinha é homenageado pela Câmara de Rio Branco
+- Acre tem queda de quase 20% nos crimes violentos até novembro, diz relatório
+  - Acre tem queda de quase 20% nos crimes violentos até novembro, diz relatório: veja os pontos principais
+  - Entenda acre tem queda de quase 20% nos crimes violentos até novembro, diz relatório
+  - ContilNet / Instagram informa: Acre tem queda de quase 20% nos crimes violentos até novembro, diz relatório
+- Seca atinge 15 municípios do Acre em novembro, aponta levantamento
+  - Seca atinge 15 municípios do Acre em novembro, aponta levantamento: veja os pontos principais
+  - Entenda seca atinge 15 municípios do Acre em novembro, aponta levantamento
+  - ContilNet / Instagram informa: Seca atinge 15 municípios do Acre em novembro, aponta levantamento
+- Conheça a história da Kaleb, loja de materiais de construção no Acre
+  - Conheça a história da Kaleb, loja de materiais de construção no Acre: veja os pontos principais
+  - Entenda conheça a história da Kaleb, loja de materiais de construção no Acre
+  - ContilNet / Instagram informa: Conheça a história da Kaleb, loja de materiais de construção no Acre
+- Casos de HIV avançam entre os jovens na fronteira com o Acre
+  - Casos de HIV avançam entre os jovens na fronteira com o Acre: veja os pontos principais
+  - Entenda casos de HIV avançam entre os jovens na fronteira com o Acre
+  - ContilNet / Instagram informa: Casos de HIV avançam entre os jovens na fronteira com o Acre
 
 ## Formatos especiais seguros
-- guia de servico: Terceirizados da limpeza escolar relatam até 2 meses sem salário e 5 meses sem vale-alimentação em Cruzeiro do Sul
+- comparativo rapido: Após 6 meses sem luz, família da Terra Indígena Puyanawa consegue na Justiça instalação de energia
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- linha do tempo curta: Prefeitura de Cruzeiro do Sul passa a exigir Certidão Negativa Criminal para nomeações na gestão
+- guia de servico: Apostadores de quatro cidades do Acre ganham prêmio na Mega-Sena
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- linha do tempo curta: Deracre conclui 14 pontes de madeira em ramais do Projeto Santa Luzia em Cruzeiro do Sul
+- agenda visual: Empregos formais no turismo crescem 26,1% no Acre em três anos e superam a média nacional
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- agenda visual: Presidente Joabe Lira fala sobre reconhecimento a personalidades que fazem parte da história da capital
+- guia de servico: Pesquisa com participação da Ufac sobre leishmaniose no Acre conquista prêmio internacional no Chile
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- agenda visual: TSE remaneja R$ 957 mil do orçamento do TRE do Acre para investimentos
+- linha do tempo curta: Prefeitura de Rio Branco anuncia ampliação da frota de transporte para pessoas com deficiência
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- linha do tempo curta: Período mais chuvoso começa no Acre com previsão de temporais, raios e ventanias em dezembro
+- agenda visual: Manifestantes prometem fechar a BR-317 durante protesto por melhorias na quarta-feira
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- linha do tempo curta: Bispos espanhóis pedem distância entre fé cristã e ideologias partidárias
+- guia de servico: Ufac anuncia três novos cursos de graduação com 50 vagas cada
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- agenda visual: Campeonato Acreano de Kung Fu reúne mais de 200 atletas em Rio Branco
+- agenda visual: Acre registra crescimento de 26,1% e se destaca na geração de empregos no turismo
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- agenda visual: Temyllis destaca parceria entre Seagri e Deracre para garantir acesso e fortalecer produção rural no Acre: “É isso que o produtor precisa”
+- agenda visual: Com alta de 26,1%, Acre desponta entre os campeões nacionais do emprego no turismo
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- agenda visual: Após quase 6 anos, Falcão se despede da Defesa Civil de Rio Branco: “dever cumprido”
+- agenda visual: “Vou sair daqui de cabeça erguida e realizada”: CNH Social beneficia mais de 1,8 mil pessoas no Acre
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- agenda visual: Programa O X da Questão (29/11): destaca o histórico pronto-socorro da Santa Casa e bastidores da política acreana
+- guia de impacto no bolso: Acre gera 4,5 mil empregos formais em 2026, com destaque para mulheres e jovens
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
-- agenda visual: Acre expõe 30 mil peças e impulsiona vendas de artesanato no Rio de Janeiro
+- guia de servico: Escolas Estaduais de Cruzeiro do Sul vão realizar Dia de Paralisação caso governo não faça pagamento de recurso (PDDE)
   Guarda: Usar apenas fatos da fonte, sem sensacionalismo e sem prometer dado nao apurado.
